@@ -57,7 +57,7 @@ def _shift_line(source, line, new_ts):
 def test_replay_is_faithful_to_source(scenario, tmp_path):
     sources = discover(DATASET, scenario)
     if not sources:
-        pytest.skip(f"{scenario} 데이터셋 없음 (MVP 3종만 커밋됨)")
+        pytest.skip(f"{scenario} 데이터셋 없음 (커밋 범위는 datasets/sn/README 참조)")
 
     loaded = load(sources)
     t0 = measure_start(loaded)

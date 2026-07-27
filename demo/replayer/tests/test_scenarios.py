@@ -13,7 +13,7 @@ DATASET = Path("datasets/sn")
 
 def _skip_if_absent(scenario: str):
     if not discover(DATASET, scenario):
-        pytest.skip(f"{scenario} 데이터셋 없음 (MVP 3종만 커밋됨)")
+        pytest.skip(f"{scenario} 데이터셋 없음 (커밋 범위는 datasets/sn/README 참조)")
 
 
 @pytest.mark.parametrize("scenario", list(SCENARIOS))

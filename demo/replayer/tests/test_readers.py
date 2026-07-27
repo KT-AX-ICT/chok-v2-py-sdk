@@ -90,6 +90,30 @@ def test_read_nginx_empty_file_yields_nothing():
     assert list(read_nginx(path)) == []
 
 
+def test_read_nginx_continuation_lines_inherit_last_timestamp(tmp_path):
+    # v1(code_user) 실측 — RPC 접속 실패 시 nginx 가 Lua 스택 트레이스백을 시각 없이 여러 줄
+    # 찍는다. `read_log` 의 THRIFT 연속 줄과 동형 — 앞 레코드 시각을 물려받아 유실 없이 흘린다.
+    text = (
+        "2025/11/04 02:00:19 [error] 1#1: *123 lua entry thread aborted: failed\n"
+        "stack traceback:\n"
+        "coroutine 0:\n"
+        "\t[C]: in function 'error'\n"
+    )
+    path = tmp_path / "n.log"
+    path.write_bytes(text.encode())
+    records = list(read_nginx(path))
+    assert len(records) == 4
+    assert all(r.ts == records[0].ts for r in records)
+    assert [r.line for r in records] == text.splitlines(keepends=True)
+
+
+def test_read_nginx_missing_timestamp_on_first_line_raises(tmp_path):
+    path = tmp_path / "n.log"
+    path.write_bytes(b"stack traceback:\ncoroutine 0:\n")
+    with pytest.raises(ValueError):
+        list(read_nginx(path))
+
+
 def test_read_nginx_parses_error_log_format():
     # 함정 1 — NginxThrift_.log 만 nginx error_log 포맷이다. 단일 파서 가정 시 200행 전량 유실.
     path = scenario_dir("log_data", "Code_Stop_MediaService") / "NginxThrift_.log"

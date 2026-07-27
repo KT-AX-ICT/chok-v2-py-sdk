@@ -29,7 +29,7 @@ Thumbs.db
 scratch/
 *.local.json
 
-# 데이터셋 (ADR-004) — 전체는 833MB 라 MVP 3종의 log/metric/trace 만 커밋한다.
+# 데이터셋 (ADR-004) — 전체는 833MB 라 MVP(v0) 3종 + v1 2종의 log/metric/trace 만 커밋한다.
 # 나머지 시나리오와 api_responses/coverage_data 는 별도 공유. 폴더 구조는 README 로 유지.
 # baseline 데이터셋(Normal_Baseline_*)도 커밋하지 않는다 — 로컬 배치만, 별도 공유.
 datasets/sn/*/*
@@ -38,12 +38,18 @@ datasets/sn/*/Normal_Baseline_*/
 !datasets/sn/log_data/Perf_CPU_Contention_*/
 !datasets/sn/log_data/Svc_Kill_Media_*/
 !datasets/sn/log_data/Code_Stop_MediaService_*/
+!datasets/sn/log_data/Code_Stop_TextService_*/
+!datasets/sn/log_data/Code_Stop_UserService_*/
 !datasets/sn/metric_data/Perf_CPU_Contention_*/
 !datasets/sn/metric_data/Svc_Kill_Media_*/
 !datasets/sn/metric_data/Code_Stop_MediaService_*/
+!datasets/sn/metric_data/Code_Stop_TextService_*/
+!datasets/sn/metric_data/Code_Stop_UserService_*/
 !datasets/sn/trace_data/Perf_CPU_Contention_*/
 !datasets/sn/trace_data/Svc_Kill_Media_*/
 !datasets/sn/trace_data/Code_Stop_MediaService_*/
+!datasets/sn/trace_data/Code_Stop_TextService_*/
+!datasets/sn/trace_data/Code_Stop_UserService_*/
 
 # 리플레이어 출력 — 실행 시 생성되는 런타임 산출물
 var/

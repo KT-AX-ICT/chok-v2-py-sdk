@@ -1,0 +1,1201 @@
+[2025-Nov-04 02:25:18.962074] <info>: (ComposePostService.cpp:117:main) Starting the compose-post-service server ...
+[2025-Nov-04 02:27:21.613151] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=463433468416915072, user=6T1]
+[2025-Nov-04 02:27:21.616325] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614609965350912 [req_id=463433468416915072]
+[2025-Nov-04 02:27:21.616397] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=463433468416915072]
+[2025-Nov-04 02:27:21.616429] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=463433468416915072]
+Thrift: Tue Nov  4 02:27:21 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:27:21.625962] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:27:26.984245] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=360797831545571904, user=6T1]
+[2025-Nov-04 02:27:26.985251] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614609987342336 [req_id=360797831545571904]
+[2025-Nov-04 02:27:26.985558] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=360797831545571904]
+[2025-Nov-04 02:27:26.985630] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=360797831545571904]
+Thrift: Tue Nov  4 02:27:26 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:27:26.996461] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:27:32.359542] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=597021382128091776, user=6T1]
+[2025-Nov-04 02:27:32.360675] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610009358336 [req_id=597021382128091776]
+[2025-Nov-04 02:27:32.360898] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=597021382128091776]
+[2025-Nov-04 02:27:32.360974] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=597021382128091776]
+Thrift: Tue Nov  4 02:27:32 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:27:32.372245] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:27:37.752726] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1063975801847622528, user=6T1]
+[2025-Nov-04 02:27:37.754605] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610031452160 [req_id=1063975801847622528]
+[2025-Nov-04 02:27:37.755532] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1063975801847622528]
+[2025-Nov-04 02:27:37.755605] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1063975801847622528]
+Thrift: Tue Nov  4 02:27:37 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:27:37.764786] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:27:43.132980] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=818769099664387072, user=6T1]
+[2025-Nov-04 02:27:43.134289] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610053484544 [req_id=818769099664387072]
+[2025-Nov-04 02:27:43.134381] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=818769099664387072]
+[2025-Nov-04 02:27:43.134410] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=818769099664387072]
+Thrift: Tue Nov  4 02:27:43 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:27:43.144732] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:27:48.480459] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=422322862213405696, user=6T1]
+[2025-Nov-04 02:27:48.481473] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610075389952 [req_id=422322862213405696]
+[2025-Nov-04 02:27:48.481538] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=422322862213405696]
+[2025-Nov-04 02:27:48.481571] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=422322862213405696]
+Thrift: Tue Nov  4 02:27:48 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:27:48.492399] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:27:53.828988] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=25746685503153044, user=6T1]
+[2025-Nov-04 02:27:53.831234] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610097299456 [req_id=25746685503153044]
+[2025-Nov-04 02:27:53.831312] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=25746685503153044]
+[2025-Nov-04 02:27:53.831591] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=25746685503153044]
+Thrift: Tue Nov  4 02:27:53 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:27:53.841360] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:27:59.193138] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=30111628213049120, user=6T1]
+[2025-Nov-04 02:27:59.194323] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610119266304 [req_id=30111628213049120]
+[2025-Nov-04 02:27:59.194396] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=30111628213049120]
+[2025-Nov-04 02:27:59.194612] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=30111628213049120]
+Thrift: Tue Nov  4 02:27:59 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:27:59.205495] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:28:04.533793] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=462234147395080000, user=6T1]
+[2025-Nov-04 02:28:04.535022] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610141143040 [req_id=462234147395080000]
+[2025-Nov-04 02:28:04.535131] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=462234147395080000]
+[2025-Nov-04 02:28:04.535161] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=462234147395080000]
+Thrift: Tue Nov  4 02:28:04 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:28:04.545452] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:28:09.895813] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=492728281085912512, user=6T1]
+[2025-Nov-04 02:28:09.898796] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610163113984 [req_id=492728281085912512]
+[2025-Nov-04 02:28:09.898876] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=492728281085912512]
+[2025-Nov-04 02:28:09.898999] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=492728281085912512]
+Thrift: Tue Nov  4 02:28:09 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:28:09.909064] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:28:15.267075] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=583758148913903104, user=6T1]
+[2025-Nov-04 02:28:15.268415] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610185109504 [req_id=583758148913903104]
+[2025-Nov-04 02:28:15.268490] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=583758148913903104]
+[2025-Nov-04 02:28:15.268527] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=583758148913903104]
+Thrift: Tue Nov  4 02:28:15 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:28:15.279026] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:28:20.660933] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=377187187882767808, user=6T1]
+[2025-Nov-04 02:28:20.662151] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610207199232 [req_id=377187187882767808]
+[2025-Nov-04 02:28:20.662438] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=377187187882767808]
+[2025-Nov-04 02:28:20.662489] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=377187187882767808]
+Thrift: Tue Nov  4 02:28:20 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:28:20.673276] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:28:26.032342] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=82418741605204288, user=6T1]
+[2025-Nov-04 02:28:26.034363] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610229207040 [req_id=82418741605204288]
+[2025-Nov-04 02:28:26.034451] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=82418741605204288]
+[2025-Nov-04 02:28:26.034564] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=82418741605204288]
+Thrift: Tue Nov  4 02:28:26 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:28:26.057661] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:28:31.403684] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=413696386444471424, user=6T1]
+[2025-Nov-04 02:28:31.404962] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610251202560 [req_id=413696386444471424]
+[2025-Nov-04 02:28:31.405028] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=413696386444471424]
+[2025-Nov-04 02:28:31.405060] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=413696386444471424]
+Thrift: Tue Nov  4 02:28:31 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:28:31.415499] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:28:36.765754] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=167155637173016000, user=6T1]
+[2025-Nov-04 02:28:36.767269] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610273165312 [req_id=167155637173016000]
+[2025-Nov-04 02:28:36.767425] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=167155637173016000]
+[2025-Nov-04 02:28:36.767494] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=167155637173016000]
+Thrift: Tue Nov  4 02:28:36 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:28:36.778429] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:28:42.135862] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1024057541263278080, user=6T1]
+[2025-Nov-04 02:28:42.138097] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610295164928 [req_id=1024057541263278080]
+[2025-Nov-04 02:28:42.138210] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1024057541263278080]
+[2025-Nov-04 02:28:42.138392] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1024057541263278080]
+Thrift: Tue Nov  4 02:28:42 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:28:42.147600] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:28:47.477372] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=838125962109167744, user=6T1]
+[2025-Nov-04 02:28:47.478673] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610317041664 [req_id=838125962109167744]
+[2025-Nov-04 02:28:47.478787] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=838125962109167744]
+[2025-Nov-04 02:28:47.478855] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=838125962109167744]
+Thrift: Tue Nov  4 02:28:47 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:28:47.489612] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:28:52.861043] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=428666095128937408, user=6T1]
+[2025-Nov-04 02:28:52.862739] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610339094528 [req_id=428666095128937408]
+[2025-Nov-04 02:28:52.862832] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=428666095128937408]
+[2025-Nov-04 02:28:52.862868] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=428666095128937408]
+Thrift: Tue Nov  4 02:28:52 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:28:52.873250] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:28:58.223963] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=519372508177321792, user=6T1]
+[2025-Nov-04 02:28:58.225808] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610361061376 [req_id=519372508177321792]
+[2025-Nov-04 02:28:58.226985] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=519372508177321792]
+[2025-Nov-04 02:28:58.227086] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=519372508177321792]
+Thrift: Tue Nov  4 02:28:58 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:28:58.236143] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:29:03.586870] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1094741407766309376, user=6T1]
+[2025-Nov-04 02:29:03.587968] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610383024128 [req_id=1094741407766309376]
+[2025-Nov-04 02:29:03.588063] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1094741407766309376]
+[2025-Nov-04 02:29:03.588096] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1094741407766309376]
+Thrift: Tue Nov  4 02:29:03 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:29:03.598897] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:29:09.006337] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=424464317450379072, user=6T1]
+[2025-Nov-04 02:29:09.008125] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610405224448 [req_id=424464317450379072]
+[2025-Nov-04 02:29:09.008202] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=424464317450379072]
+[2025-Nov-04 02:29:09.008236] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=424464317450379072]
+Thrift: Tue Nov  4 02:29:09 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:29:09.018331] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:29:14.384322] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=204472002022594304, user=6T1]
+[2025-Nov-04 02:29:14.386910] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610427256832 [req_id=204472002022594304]
+[2025-Nov-04 02:29:14.386988] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=204472002022594304]
+[2025-Nov-04 02:29:14.387023] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=204472002022594304]
+Thrift: Tue Nov  4 02:29:14 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:29:14.396788] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:29:19.757130] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=17138158164705916, user=6T1]
+[2025-Nov-04 02:29:19.758507] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610449260544 [req_id=17138158164705916]
+[2025-Nov-04 02:29:19.758685] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=17138158164705916]
+[2025-Nov-04 02:29:19.758831] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=17138158164705916]
+Thrift: Tue Nov  4 02:29:19 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:29:19.774750] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:29:25.173914] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=6728450413927936, user=6T1]
+[2025-Nov-04 02:29:25.175239] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610471444480 [req_id=6728450413927936]
+[2025-Nov-04 02:29:25.175378] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=6728450413927936]
+[2025-Nov-04 02:29:25.175421] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=6728450413927936]
+Thrift: Tue Nov  4 02:29:25 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:29:25.186105] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:29:30.545368] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=245053632637293376, user=6T1]
+[2025-Nov-04 02:29:30.547241] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610493452288 [req_id=245053632637293376]
+[2025-Nov-04 02:29:30.547342] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=245053632637293376]
+[2025-Nov-04 02:29:30.547373] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=245053632637293376]
+Thrift: Tue Nov  4 02:29:30 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:29:30.557870] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:29:35.918325] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=916835979217510016, user=6T1]
+[2025-Nov-04 02:29:35.919443] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610515456000 [req_id=916835979217510016]
+[2025-Nov-04 02:29:35.919698] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=916835979217510016]
+[2025-Nov-04 02:29:35.920031] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=916835979217510016]
+Thrift: Tue Nov  4 02:29:35 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:29:35.930451] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:29:41.276968] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=476434490156536768, user=6T1]
+[2025-Nov-04 02:29:41.278201] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610537402368 [req_id=476434490156536768]
+[2025-Nov-04 02:29:41.278313] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=476434490156536768]
+[2025-Nov-04 02:29:41.278360] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=476434490156536768]
+Thrift: Tue Nov  4 02:29:41 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:29:41.289003] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:29:46.629719] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=633406324953764224, user=6T1]
+[2025-Nov-04 02:29:46.632160] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610559332352 [req_id=633406324953764224]
+[2025-Nov-04 02:29:46.632263] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=633406324953764224]
+[2025-Nov-04 02:29:46.632318] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=633406324953764224]
+Thrift: Tue Nov  4 02:29:46 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:29:46.641617] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:29:51.990033] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=252513115408962560, user=6T1]
+[2025-Nov-04 02:29:51.991577] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610581282816 [req_id=252513115408962560]
+[2025-Nov-04 02:29:51.991650] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=252513115408962560]
+[2025-Nov-04 02:29:51.991688] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=252513115408962560]
+Thrift: Tue Nov  4 02:29:52 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:29:52.002206] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:29:57.338833] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=314859832629373248, user=6T1]
+[2025-Nov-04 02:29:57.341898] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610603192320 [req_id=314859832629373248]
+[2025-Nov-04 02:29:57.341997] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=314859832629373248]
+[2025-Nov-04 02:29:57.342156] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=314859832629373248]
+Thrift: Tue Nov  4 02:29:57 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:29:57.352098] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:30:02.686286] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=566354717694992896, user=6T1]
+[2025-Nov-04 02:30:02.688582] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610625101824 [req_id=566354717694992896]
+[2025-Nov-04 02:30:02.688742] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=566354717694992896]
+[2025-Nov-04 02:30:02.688797] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=566354717694992896]
+Thrift: Tue Nov  4 02:30:02 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:30:02.698663] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:30:08.053854] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=658406873843656192, user=6T1]
+[2025-Nov-04 02:30:08.055434] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610647085056 [req_id=658406873843656192]
+[2025-Nov-04 02:30:08.055639] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=658406873843656192]
+[2025-Nov-04 02:30:08.055826] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=658406873843656192]
+Thrift: Tue Nov  4 02:30:08 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:30:08.104458] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:30:13.459428] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=443141795537303744, user=6T1]
+[2025-Nov-04 02:30:13.460792] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610669223936 [req_id=443141795537303744]
+[2025-Nov-04 02:30:13.460878] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=443141795537303744]
+[2025-Nov-04 02:30:13.460910] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=443141795537303744]
+Thrift: Tue Nov  4 02:30:13 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:30:13.471637] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:30:18.837233] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=360534078368593408, user=6T1]
+[2025-Nov-04 02:30:18.838975] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610691252224 [req_id=360534078368593408]
+[2025-Nov-04 02:30:18.839803] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=360534078368593408]
+[2025-Nov-04 02:30:18.839886] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=360534078368593408]
+Thrift: Tue Nov  4 02:30:18 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:30:18.849222] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:30:24.194950] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=864143448762130304, user=6T1]
+[2025-Nov-04 02:30:24.199214] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610713206784 [req_id=864143448762130304]
+[2025-Nov-04 02:30:24.199440] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=864143448762130304]
+[2025-Nov-04 02:30:24.199927] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=864143448762130304]
+Thrift: Tue Nov  4 02:30:24 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:30:24.209806] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:30:29.542798] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=82979280072935504, user=6T1]
+[2025-Nov-04 02:30:29.544016] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610735099904 [req_id=82979280072935504]
+[2025-Nov-04 02:30:29.544088] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=82979280072935504]
+[2025-Nov-04 02:30:29.544118] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=82979280072935504]
+Thrift: Tue Nov  4 02:30:29 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:30:29.564292] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:30:34.907971] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=273083364499064608, user=6T1]
+[2025-Nov-04 02:30:34.910043] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610757079040 [req_id=273083364499064608]
+[2025-Nov-04 02:30:34.910187] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=273083364499064608]
+[2025-Nov-04 02:30:34.910273] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=273083364499064608]
+Thrift: Tue Nov  4 02:30:34 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:30:34.920294] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:30:40.293298] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=448011118514001984, user=6T1]
+[2025-Nov-04 02:30:40.294456] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610779136000 [req_id=448011118514001984]
+[2025-Nov-04 02:30:40.294552] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=448011118514001984]
+[2025-Nov-04 02:30:40.294625] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=448011118514001984]
+Thrift: Tue Nov  4 02:30:40 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:30:40.306101] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:30:45.666446] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1099324348703854720, user=6T1]
+[2025-Nov-04 02:30:45.667455] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610801143808 [req_id=1099324348703854720]
+[2025-Nov-04 02:30:45.667553] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1099324348703854720]
+[2025-Nov-04 02:30:45.667757] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1099324348703854720]
+Thrift: Tue Nov  4 02:30:45 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:30:45.679168] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:30:51.024754] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=339762525393689088, user=6T1]
+[2025-Nov-04 02:30:51.026704] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610823094272 [req_id=339762525393689088]
+[2025-Nov-04 02:30:51.026800] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=339762525393689088]
+[2025-Nov-04 02:30:51.026904] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=339762525393689088]
+Thrift: Tue Nov  4 02:30:51 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:30:51.037057] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:30:56.364976] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=340358633089622784, user=6T1]
+[2025-Nov-04 02:30:56.365964] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610844962816 [req_id=340358633089622784]
+[2025-Nov-04 02:30:56.366029] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=340358633089622784]
+[2025-Nov-04 02:30:56.366059] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=340358633089622784]
+Thrift: Tue Nov  4 02:30:56 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:30:56.377081] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:31:01.725493] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=712342263712038272, user=6T1]
+[2025-Nov-04 02:31:01.726879] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610866921472 [req_id=712342263712038272]
+[2025-Nov-04 02:31:01.726963] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=712342263712038272]
+[2025-Nov-04 02:31:01.726996] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=712342263712038272]
+Thrift: Tue Nov  4 02:31:01 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:31:01.737650] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:31:07.088482] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=704500923882394368, user=6T1]
+[2025-Nov-04 02:31:07.090460] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610888892416 [req_id=704500923882394368]
+[2025-Nov-04 02:31:07.091086] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=704500923882394368]
+[2025-Nov-04 02:31:07.091137] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=704500923882394368]
+Thrift: Tue Nov  4 02:31:07 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:31:07.101082] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:31:12.446415] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=439366208386028416, user=6T1]
+[2025-Nov-04 02:31:12.448098] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610910834688 [req_id=439366208386028416]
+[2025-Nov-04 02:31:12.448176] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=439366208386028416]
+[2025-Nov-04 02:31:12.448206] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=439366208386028416]
+Thrift: Tue Nov  4 02:31:12 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:31:12.458617] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:31:17.805878] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=733576208875244416, user=6T1]
+[2025-Nov-04 02:31:17.807533] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610932785152 [req_id=733576208875244416]
+[2025-Nov-04 02:31:17.807606] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=733576208875244416]
+[2025-Nov-04 02:31:17.807651] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=733576208875244416]
+Thrift: Tue Nov  4 02:31:17 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:31:17.818078] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:31:23.164733] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=683617086367614848, user=6T1]
+[2025-Nov-04 02:31:23.166808] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610954739712 [req_id=683617086367614848]
+[2025-Nov-04 02:31:23.166875] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=683617086367614848]
+[2025-Nov-04 02:31:23.166916] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=683617086367614848]
+Thrift: Tue Nov  4 02:31:23 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:31:23.187076] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:31:28.539221] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=274219031199900864, user=6T1]
+[2025-Nov-04 02:31:28.540356] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610976751616 [req_id=274219031199900864]
+[2025-Nov-04 02:31:28.540427] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=274219031199900864]
+[2025-Nov-04 02:31:28.540792] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=274219031199900864]
+Thrift: Tue Nov  4 02:31:28 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:31:28.551765] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:31:33.944321] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=833604619481287936, user=6T1]
+[2025-Nov-04 02:31:33.946191] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614610998890496 [req_id=833604619481287936]
+[2025-Nov-04 02:31:33.946285] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=833604619481287936]
+[2025-Nov-04 02:31:33.946315] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=833604619481287936]
+Thrift: Tue Nov  4 02:31:33 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:31:33.956864] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:31:39.318078] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=99685888117803312, user=6T1]
+[2025-Nov-04 02:31:39.319981] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611020902400 [req_id=99685888117803312]
+[2025-Nov-04 02:31:39.320569] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=99685888117803312]
+[2025-Nov-04 02:31:39.320621] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=99685888117803312]
+Thrift: Tue Nov  4 02:31:39 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:31:39.330793] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:31:44.716268] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=39625372404272824, user=6T1]
+[2025-Nov-04 02:31:44.717994] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611043012608 [req_id=39625372404272824]
+[2025-Nov-04 02:31:44.718087] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=39625372404272824]
+[2025-Nov-04 02:31:44.718121] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=39625372404272824]
+Thrift: Tue Nov  4 02:31:44 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:31:44.728481] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:31:50.115049] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=764063766869436160, user=6T1]
+[2025-Nov-04 02:31:50.116563] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611065122816 [req_id=764063766869436160]
+[2025-Nov-04 02:31:50.116667] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=764063766869436160]
+[2025-Nov-04 02:31:50.116699] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=764063766869436160]
+Thrift: Tue Nov  4 02:31:50 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:31:50.127375] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:31:55.486463] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=855118609285607552, user=6T1]
+[2025-Nov-04 02:31:55.488842] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611087130624 [req_id=855118609285607552]
+[2025-Nov-04 02:31:55.489345] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=855118609285607552]
+[2025-Nov-04 02:31:55.489419] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=855118609285607552]
+Thrift: Tue Nov  4 02:31:55 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:31:55.499185] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:32:00.880863] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=104012076673895952, user=6T1]
+[2025-Nov-04 02:32:00.882309] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611109220352 [req_id=104012076673895952]
+[2025-Nov-04 02:32:00.882422] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=104012076673895952]
+[2025-Nov-04 02:32:00.882823] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=104012076673895952]
+Thrift: Tue Nov  4 02:32:00 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:32:00.893401] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:32:06.249664] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=403002879690811136, user=6T1]
+[2025-Nov-04 02:32:06.251056] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611131211776 [req_id=403002879690811136]
+[2025-Nov-04 02:32:06.251136] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=403002879690811136]
+[2025-Nov-04 02:32:06.251722] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=403002879690811136]
+Thrift: Tue Nov  4 02:32:06 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:32:06.261538] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:32:11.607377] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=807717361496748416, user=6T1]
+[2025-Nov-04 02:32:11.610317] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611153162240 [req_id=807717361496748416]
+[2025-Nov-04 02:32:11.610400] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=807717361496748416]
+[2025-Nov-04 02:32:11.610431] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=807717361496748416]
+Thrift: Tue Nov  4 02:32:11 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:32:11.620303] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:32:16.992715] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=677650747795933440, user=6T1]
+[2025-Nov-04 02:32:16.994159] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611175215104 [req_id=677650747795933440]
+[2025-Nov-04 02:32:16.994229] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=677650747795933440]
+[2025-Nov-04 02:32:16.994268] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=677650747795933440]
+Thrift: Tue Nov  4 02:32:17 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:32:17.004874] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:32:22.347626] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=143873014018705168, user=6T1]
+[2025-Nov-04 02:32:22.348938] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611197149184 [req_id=143873014018705168]
+[2025-Nov-04 02:32:22.349346] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=143873014018705168]
+[2025-Nov-04 02:32:22.349426] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=143873014018705168]
+Thrift: Tue Nov  4 02:32:22 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:32:22.360201] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:32:27.714635] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=974075370151448576, user=6T1]
+[2025-Nov-04 02:32:27.717284] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611219140608 [req_id=974075370151448576]
+[2025-Nov-04 02:32:27.717364] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=974075370151448576]
+[2025-Nov-04 02:32:27.717399] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=974075370151448576]
+Thrift: Tue Nov  4 02:32:27 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:32:27.727082] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:32:33.067748] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=454695669066441856, user=6T1]
+[2025-Nov-04 02:32:33.069338] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611241062400 [req_id=454695669066441856]
+[2025-Nov-04 02:32:33.069414] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=454695669066441856]
+[2025-Nov-04 02:32:33.069481] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=454695669066441856]
+Thrift: Tue Nov  4 02:32:33 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:32:33.079711] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:32:38.426664] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=448254617372613952, user=6T1]
+[2025-Nov-04 02:32:38.428021] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611263008768 [req_id=448254617372613952]
+[2025-Nov-04 02:32:38.428098] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=448254617372613952]
+[2025-Nov-04 02:32:38.428128] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=448254617372613952]
+Thrift: Tue Nov  4 02:32:38 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:32:38.439028] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:32:43.794776] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=131273638502131296, user=6T1]
+[2025-Nov-04 02:32:43.796633] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611285000192 [req_id=131273638502131296]
+[2025-Nov-04 02:32:43.796723] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=131273638502131296]
+[2025-Nov-04 02:32:43.796873] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=131273638502131296]
+Thrift: Tue Nov  4 02:32:43 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:32:43.806870] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:32:49.151251] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=627753105565683712, user=6T1]
+[2025-Nov-04 02:32:49.153055] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611306938368 [req_id=627753105565683712]
+[2025-Nov-04 02:32:49.153306] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=627753105565683712]
+[2025-Nov-04 02:32:49.153467] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=627753105565683712]
+Thrift: Tue Nov  4 02:32:49 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:32:49.163292] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:32:54.499172] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1111359636673910016, user=6T1]
+[2025-Nov-04 02:32:54.500414] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611328843776 [req_id=1111359636673910016]
+[2025-Nov-04 02:32:54.501076] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1111359636673910016]
+[2025-Nov-04 02:32:54.501119] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1111359636673910016]
+Thrift: Tue Nov  4 02:32:54 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:32:54.511421] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:32:59.862780] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=294640939132523392, user=6T1]
+[2025-Nov-04 02:32:59.865374] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611350814720 [req_id=294640939132523392]
+[2025-Nov-04 02:32:59.865456] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=294640939132523392]
+[2025-Nov-04 02:32:59.865487] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=294640939132523392]
+Thrift: Tue Nov  4 02:32:59 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:32:59.875285] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:33:05.218562] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=716536843822041984, user=6T1]
+[2025-Nov-04 02:33:05.219922] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611372748800 [req_id=716536843822041984]
+[2025-Nov-04 02:33:05.219997] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=716536843822041984]
+[2025-Nov-04 02:33:05.220052] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=716536843822041984]
+Thrift: Tue Nov  4 02:33:05 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:33:05.230476] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:33:10.574182] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=584952873086494976, user=6T1]
+[2025-Nov-04 02:33:10.575555] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611394686976 [req_id=584952873086494976]
+[2025-Nov-04 02:33:10.575661] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=584952873086494976]
+[2025-Nov-04 02:33:10.575704] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=584952873086494976]
+Thrift: Tue Nov  4 02:33:10 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:33:10.586466] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:33:15.918615] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1113872687095370112, user=6T1]
+[2025-Nov-04 02:33:15.920901] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611416580096 [req_id=1113872687095370112]
+[2025-Nov-04 02:33:15.921021] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1113872687095370112]
+[2025-Nov-04 02:33:15.921086] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1113872687095370112]
+Thrift: Tue Nov  4 02:33:15 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:33:15.931358] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:33:21.281921] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1064303753320743424, user=6T1]
+[2025-Nov-04 02:33:21.283106] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611438542848 [req_id=1064303753320743424]
+[2025-Nov-04 02:33:21.283174] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1064303753320743424]
+[2025-Nov-04 02:33:21.283613] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1064303753320743424]
+Thrift: Tue Nov  4 02:33:21 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:33:21.310014] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:33:26.665439] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=319386914221024832, user=6T1]
+[2025-Nov-04 02:33:26.666742] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611460595712 [req_id=319386914221024832]
+[2025-Nov-04 02:33:26.666849] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=319386914221024832]
+[2025-Nov-04 02:33:26.666916] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=319386914221024832]
+Thrift: Tue Nov  4 02:33:26 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:33:26.677490] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:33:32.016701] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=708966015422426624, user=6T1]
+[2025-Nov-04 02:33:32.018932] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611482517504 [req_id=708966015422426624]
+[2025-Nov-04 02:33:32.019239] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=708966015422426624]
+[2025-Nov-04 02:33:32.019276] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=708966015422426624]
+Thrift: Tue Nov  4 02:33:32 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:33:32.029132] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:33:37.363805] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=567304800827303616, user=6T1]
+[2025-Nov-04 02:33:37.365181] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611504414720 [req_id=567304800827303616]
+[2025-Nov-04 02:33:37.365282] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=567304800827303616]
+[2025-Nov-04 02:33:37.365350] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=567304800827303616]
+Thrift: Tue Nov  4 02:33:37 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:33:37.375662] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:33:42.740526] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=913703226330864896, user=6T1]
+[2025-Nov-04 02:33:42.741543] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611526438912 [req_id=913703226330864896]
+[2025-Nov-04 02:33:42.741790] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=913703226330864896]
+[2025-Nov-04 02:33:42.741869] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=913703226330864896]
+Thrift: Tue Nov  4 02:33:42 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:33:42.752793] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:33:48.089989] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=951687155398943872, user=6T1]
+[2025-Nov-04 02:33:48.092385] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611548356608 [req_id=951687155398943872]
+[2025-Nov-04 02:33:48.092506] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=951687155398943872]
+[2025-Nov-04 02:33:48.092564] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=951687155398943872]
+Thrift: Tue Nov  4 02:33:48 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:33:48.103021] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:33:53.451696] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=992078975108014464, user=6T1]
+[2025-Nov-04 02:33:53.452700] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611570311168 [req_id=992078975108014464]
+[2025-Nov-04 02:33:53.452783] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=992078975108014464]
+[2025-Nov-04 02:33:53.452819] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=992078975108014464]
+Thrift: Tue Nov  4 02:33:53 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:33:53.463920] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:33:58.810474] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1112129899083623680, user=6T1]
+[2025-Nov-04 02:33:58.811798] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611592261632 [req_id=1112129899083623680]
+[2025-Nov-04 02:33:58.811871] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1112129899083623680]
+[2025-Nov-04 02:33:58.811900] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1112129899083623680]
+Thrift: Tue Nov  4 02:33:58 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:33:58.822192] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:34:04.226268] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1009696609675219840, user=6T1]
+[2025-Nov-04 02:34:04.228843] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611614449664 [req_id=1009696609675219840]
+[2025-Nov-04 02:34:04.228962] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1009696609675219840]
+[2025-Nov-04 02:34:04.229035] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1009696609675219840]
+Thrift: Tue Nov  4 02:34:04 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:34:04.239046] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:34:09.577650] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=618493033389978368, user=6T1]
+[2025-Nov-04 02:34:09.578923] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611636363264 [req_id=618493033389978368]
+[2025-Nov-04 02:34:09.579006] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=618493033389978368]
+[2025-Nov-04 02:34:09.579039] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=618493033389978368]
+Thrift: Tue Nov  4 02:34:09 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:34:09.590050] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:34:14.928978] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1138059532280762624, user=6T1]
+[2025-Nov-04 02:34:14.930584] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611658280960 [req_id=1138059532280762624]
+[2025-Nov-04 02:34:14.930655] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1138059532280762624]
+[2025-Nov-04 02:34:14.930692] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1138059532280762624]
+Thrift: Tue Nov  4 02:34:14 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:34:14.940507] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:34:20.301117] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=67677463469626640, user=6T1]
+[2025-Nov-04 02:34:20.303244] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611680288768 [req_id=67677463469626640]
+[2025-Nov-04 02:34:20.303344] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=67677463469626640]
+[2025-Nov-04 02:34:20.303794] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=67677463469626640]
+Thrift: Tue Nov  4 02:34:20 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:34:20.313389] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:34:25.690111] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=223644575251596992, user=6T1]
+[2025-Nov-04 02:34:25.691266] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611702362112 [req_id=223644575251596992]
+[2025-Nov-04 02:34:25.691335] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=223644575251596992]
+[2025-Nov-04 02:34:25.691365] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=223644575251596992]
+Thrift: Tue Nov  4 02:34:25 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:34:25.702594] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:34:31.059792] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=606102191274270848, user=6T1]
+[2025-Nov-04 02:34:31.061235] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611724353536 [req_id=606102191274270848]
+[2025-Nov-04 02:34:31.061315] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=606102191274270848]
+[2025-Nov-04 02:34:31.061348] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=606102191274270848]
+Thrift: Tue Nov  4 02:34:31 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:34:31.072459] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:34:36.444988] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=165131543108252992, user=6T1]
+[2025-Nov-04 02:34:36.447255] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611746414592 [req_id=165131543108252992]
+[2025-Nov-04 02:34:36.447520] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=165131543108252992]
+[2025-Nov-04 02:34:36.447734] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=165131543108252992]
+Thrift: Tue Nov  4 02:34:36 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:34:36.457234] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:34:41.811924] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=434395370951013312, user=6T1]
+[2025-Nov-04 02:34:41.813264] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611768393728 [req_id=434395370951013312]
+[2025-Nov-04 02:34:41.813369] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=434395370951013312]
+[2025-Nov-04 02:34:41.813420] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=434395370951013312]
+Thrift: Tue Nov  4 02:34:41 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:34:41.978158] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:34:47.342450] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=397723824289732480, user=6T1]
+[2025-Nov-04 02:34:47.344988] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611791052800 [req_id=397723824289732480]
+[2025-Nov-04 02:34:47.345068] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=397723824289732480]
+[2025-Nov-04 02:34:47.345125] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=397723824289732480]
+Thrift: Tue Nov  4 02:34:47 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:34:47.354350] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:34:52.704738] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1127226420272421632, user=6T1]
+[2025-Nov-04 02:34:52.706965] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611813015552 [req_id=1127226420272421632]
+[2025-Nov-04 02:34:52.707075] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1127226420272421632]
+[2025-Nov-04 02:34:52.707159] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1127226420272421632]
+Thrift: Tue Nov  4 02:34:52 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:34:52.716641] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:34:58.095510] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=790105738062044800, user=6T1]
+[2025-Nov-04 02:34:58.097472] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611835092992 [req_id=790105738062044800]
+[2025-Nov-04 02:34:58.097578] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=790105738062044800]
+[2025-Nov-04 02:34:58.097640] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=790105738062044800]
+Thrift: Tue Nov  4 02:34:58 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:34:58.108210] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:35:03.442654] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=51685697719274624, user=6T1]
+[2025-Nov-04 02:35:03.443677] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611856994304 [req_id=51685697719274624]
+[2025-Nov-04 02:35:03.443819] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=51685697719274624]
+[2025-Nov-04 02:35:03.443861] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=51685697719274624]
+Thrift: Tue Nov  4 02:35:03 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:35:03.454685] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:35:08.813368] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=792502978100016000, user=6T1]
+[2025-Nov-04 02:35:08.816190] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611878998016 [req_id=792502978100016000]
+[2025-Nov-04 02:35:08.816331] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=792502978100016000]
+[2025-Nov-04 02:35:08.816426] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=792502978100016000]
+Thrift: Tue Nov  4 02:35:08 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:35:08.826316] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:35:14.172127] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=856571447471139072, user=6T1]
+[2025-Nov-04 02:35:14.173218] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611900940288 [req_id=856571447471139072]
+[2025-Nov-04 02:35:14.173284] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=856571447471139072]
+[2025-Nov-04 02:35:14.173347] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=856571447471139072]
+Thrift: Tue Nov  4 02:35:14 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:35:14.184166] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:35:19.519625] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=962887247691254784, user=6T1]
+[2025-Nov-04 02:35:19.520752] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611922845696 [req_id=962887247691254784]
+[2025-Nov-04 02:35:19.520878] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=962887247691254784]
+[2025-Nov-04 02:35:19.520920] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=962887247691254784]
+Thrift: Tue Nov  4 02:35:19 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:35:19.531576] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:35:24.878328] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=787083063885072512, user=6T1]
+[2025-Nov-04 02:35:24.881937] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611944804352 [req_id=787083063885072512]
+[2025-Nov-04 02:35:24.882060] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=787083063885072512]
+[2025-Nov-04 02:35:24.882115] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=787083063885072512]
+Thrift: Tue Nov  4 02:35:24 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:35:24.891079] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:35:30.263498] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=25896515791181756, user=6T1]
+[2025-Nov-04 02:35:30.264960] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611966853120 [req_id=25896515791181756]
+[2025-Nov-04 02:35:30.265265] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=25896515791181756]
+[2025-Nov-04 02:35:30.265682] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=25896515791181756]
+Thrift: Tue Nov  4 02:35:30 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:35:30.275563] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:35:35.611849] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=881946737373615744, user=6T1]
+[2025-Nov-04 02:35:35.613045] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614611988758528 [req_id=881946737373615744]
+[2025-Nov-04 02:35:35.613468] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=881946737373615744]
+[2025-Nov-04 02:35:35.613819] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=881946737373615744]
+Thrift: Tue Nov  4 02:35:35 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:35:35.624196] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:35:40.971989] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=770131104518192768, user=6T1]
+[2025-Nov-04 02:35:40.974073] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612010717184 [req_id=770131104518192768]
+[2025-Nov-04 02:35:40.974342] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=770131104518192768]
+[2025-Nov-04 02:35:40.974724] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=770131104518192768]
+Thrift: Tue Nov  4 02:35:40 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:35:40.984781] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:35:46.334009] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1107706408633403264, user=6T1]
+[2025-Nov-04 02:35:46.335319] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612032675840 [req_id=1107706408633403264]
+[2025-Nov-04 02:35:46.335386] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1107706408633403264]
+[2025-Nov-04 02:35:46.335415] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1107706408633403264]
+Thrift: Tue Nov  4 02:35:46 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:35:46.345912] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:35:51.682944] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=619775652565783552, user=6T1]
+[2025-Nov-04 02:35:51.684185] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612054585344 [req_id=619775652565783552]
+[2025-Nov-04 02:35:51.684307] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=619775652565783552]
+[2025-Nov-04 02:35:51.685148] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=619775652565783552]
+Thrift: Tue Nov  4 02:35:51 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:35:51.694906] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:35:57.065008] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=730952606018893696, user=6T1]
+[2025-Nov-04 02:35:57.066748] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612076634112 [req_id=730952606018893696]
+[2025-Nov-04 02:35:57.067366] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=730952606018893696]
+[2025-Nov-04 02:35:57.067406] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=730952606018893696]
+Thrift: Tue Nov  4 02:35:57 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:35:57.077071] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:36:02.427647] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1089559458705418624, user=6T1]
+[2025-Nov-04 02:36:02.428826] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612098596864 [req_id=1089559458705418624]
+[2025-Nov-04 02:36:02.428926] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1089559458705418624]
+[2025-Nov-04 02:36:02.428963] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1089559458705418624]
+Thrift: Tue Nov  4 02:36:02 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:36:02.439717] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:36:07.803719] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=299217210831551744, user=6T1]
+[2025-Nov-04 02:36:07.805040] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612120616960 [req_id=299217210831551744]
+[2025-Nov-04 02:36:07.805113] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=299217210831551744]
+[2025-Nov-04 02:36:07.805143] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=299217210831551744]
+Thrift: Tue Nov  4 02:36:07 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:36:07.816479] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:36:13.185580] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=675137295793204352, user=6T1]
+[2025-Nov-04 02:36:13.187581] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612142665728 [req_id=675137295793204352]
+[2025-Nov-04 02:36:13.187649] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=675137295793204352]
+[2025-Nov-04 02:36:13.187679] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=675137295793204352]
+Thrift: Tue Nov  4 02:36:13 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:36:13.198614] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:36:18.558373] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=817599093068065280, user=6T1]
+[2025-Nov-04 02:36:18.559977] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612164669440 [req_id=817599093068065280]
+[2025-Nov-04 02:36:18.560552] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=817599093068065280]
+[2025-Nov-04 02:36:18.560611] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=817599093068065280]
+Thrift: Tue Nov  4 02:36:18 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:36:18.570478] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:36:23.916144] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=558600741538119488, user=6T1]
+[2025-Nov-04 02:36:23.917667] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612186615808 [req_id=558600741538119488]
+[2025-Nov-04 02:36:23.917899] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=558600741538119488]
+[2025-Nov-04 02:36:23.917960] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=558600741538119488]
+Thrift: Tue Nov  4 02:36:23 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:36:23.927780] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:36:29.264480] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=479804812277411968, user=6T1]
+[2025-Nov-04 02:36:29.266709] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612208525312 [req_id=479804812277411968]
+[2025-Nov-04 02:36:29.266803] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=479804812277411968]
+[2025-Nov-04 02:36:29.266835] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=479804812277411968]
+Thrift: Tue Nov  4 02:36:29 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:36:29.291550] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:36:34.618811] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=121424732404198944, user=6T1]
+[2025-Nov-04 02:36:34.619983] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612230451200 [req_id=121424732404198944]
+[2025-Nov-04 02:36:34.620133] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=121424732404198944]
+[2025-Nov-04 02:36:34.620247] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=121424732404198944]
+Thrift: Tue Nov  4 02:36:34 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:36:34.630605] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:36:39.972269] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=322248832239588736, user=6T1]
+[2025-Nov-04 02:36:39.973556] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612252381184 [req_id=322248832239588736]
+[2025-Nov-04 02:36:39.973701] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=322248832239588736]
+[2025-Nov-04 02:36:39.973740] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=322248832239588736]
+Thrift: Tue Nov  4 02:36:39 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:36:39.984568] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:36:45.382728] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=221817882697318048, user=6T1]
+[2025-Nov-04 02:36:45.384820] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612274544640 [req_id=221817882697318048]
+[2025-Nov-04 02:36:45.384889] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=221817882697318048]
+[2025-Nov-04 02:36:45.385171] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=221817882697318048]
+Thrift: Tue Nov  4 02:36:45 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:36:45.395017] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:36:50.754443] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1000464271643886976, user=6T1]
+[2025-Nov-04 02:36:50.755600] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612296544256 [req_id=1000464271643886976]
+[2025-Nov-04 02:36:50.755719] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1000464271643886976]
+[2025-Nov-04 02:36:50.755752] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1000464271643886976]
+Thrift: Tue Nov  4 02:36:50 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:36:50.766887] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:36:56.157979] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=510753863792005632, user=6T1]
+[2025-Nov-04 02:36:56.159587] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612318674944 [req_id=510753863792005632]
+[2025-Nov-04 02:36:56.159684] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=510753863792005632]
+[2025-Nov-04 02:36:56.159719] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=510753863792005632]
+Thrift: Tue Nov  4 02:36:56 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:36:56.170131] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:37:01.522983] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=887561549088286080, user=6T1]
+[2025-Nov-04 02:37:01.525811] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612340658176 [req_id=887561549088286080]
+[2025-Nov-04 02:37:01.525879] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=887561549088286080]
+[2025-Nov-04 02:37:01.525914] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=887561549088286080]
+Thrift: Tue Nov  4 02:37:01 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:37:01.535159] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:37:06.880653] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=472676150263513344, user=6T1]
+[2025-Nov-04 02:37:06.881890] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612362596352 [req_id=472676150263513344]
+[2025-Nov-04 02:37:06.882094] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=472676150263513344]
+[2025-Nov-04 02:37:06.882191] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=472676150263513344]
+Thrift: Tue Nov  4 02:37:06 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:37:06.892165] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:37:12.237040] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=793114055104017024, user=6T1]
+[2025-Nov-04 02:37:12.238449] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612384538624 [req_id=793114055104017024]
+[2025-Nov-04 02:37:12.238575] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=793114055104017024]
+[2025-Nov-04 02:37:12.238637] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=793114055104017024]
+Thrift: Tue Nov  4 02:37:12 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:37:12.249375] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:37:17.592727] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=714343454792214784, user=6T1]
+[2025-Nov-04 02:37:17.594889] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612406476800 [req_id=714343454792214784]
+[2025-Nov-04 02:37:17.595402] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=714343454792214784]
+[2025-Nov-04 02:37:17.595450] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=714343454792214784]
+Thrift: Tue Nov  4 02:37:17 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:37:17.604922] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:37:22.983661] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=224814929908243168, user=6T1]
+[2025-Nov-04 02:37:22.985096] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612428554240 [req_id=224814929908243168]
+[2025-Nov-04 02:37:22.985539] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=224814929908243168]
+[2025-Nov-04 02:37:22.985600] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=224814929908243168]
+Thrift: Tue Nov  4 02:37:22 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:37:22.995927] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:37:28.345903] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=956856502394096256, user=6T1]
+[2025-Nov-04 02:37:28.347362] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612450516992 [req_id=956856502394096256]
+[2025-Nov-04 02:37:28.347534] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=956856502394096256]
+[2025-Nov-04 02:37:28.347584] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=956856502394096256]
+Thrift: Tue Nov  4 02:37:28 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:37:28.358017] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:37:33.706842] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=821160484133847936, user=6T1]
+[2025-Nov-04 02:37:33.709134] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612472479744 [req_id=821160484133847936]
+[2025-Nov-04 02:37:33.709222] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=821160484133847936]
+[2025-Nov-04 02:37:33.709271] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=821160484133847936]
+Thrift: Tue Nov  4 02:37:33 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:37:33.719654] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:37:39.101996] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=587362490127945984, user=6T1]
+[2025-Nov-04 02:37:39.102893] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612494573568 [req_id=587362490127945984]
+[2025-Nov-04 02:37:39.102956] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=587362490127945984]
+[2025-Nov-04 02:37:39.103270] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=587362490127945984]
+Thrift: Tue Nov  4 02:37:39 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:37:39.113975] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:37:44.470475] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=317590166544324160, user=6T1]
+[2025-Nov-04 02:37:44.471996] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612516564992 [req_id=317590166544324160]
+[2025-Nov-04 02:37:44.472350] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=317590166544324160]
+[2025-Nov-04 02:37:44.472393] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=317590166544324160]
+Thrift: Tue Nov  4 02:37:44 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:37:44.483094] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:37:49.832961] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=87692997886272864, user=6T1]
+[2025-Nov-04 02:37:49.835546] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612538531840 [req_id=87692997886272864]
+[2025-Nov-04 02:37:49.835630] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=87692997886272864]
+[2025-Nov-04 02:37:49.835667] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=87692997886272864]
+Thrift: Tue Nov  4 02:37:49 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:37:49.845133] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:37:55.193711] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=441585838898438912, user=6T1]
+[2025-Nov-04 02:37:55.194864] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612560486400 [req_id=441585838898438912]
+[2025-Nov-04 02:37:55.195548] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=441585838898438912]
+[2025-Nov-04 02:37:55.195627] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=441585838898438912]
+Thrift: Tue Nov  4 02:37:55 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:37:55.205957] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:38:00.561401] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=193747164282636768, user=6T1]
+[2025-Nov-04 02:38:00.563100] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612582473728 [req_id=193747164282636768]
+[2025-Nov-04 02:38:00.563180] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=193747164282636768]
+[2025-Nov-04 02:38:00.563212] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=193747164282636768]
+Thrift: Tue Nov  4 02:38:00 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:38:00.573569] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:38:05.926176] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=20157229672880336, user=6T1]
+[2025-Nov-04 02:38:05.928121] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612604448768 [req_id=20157229672880336]
+[2025-Nov-04 02:38:05.928211] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=20157229672880336]
+[2025-Nov-04 02:38:05.928548] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=20157229672880336]
+Thrift: Tue Nov  4 02:38:05 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:38:05.938500] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:38:11.292687] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=583145642685876992, user=6T1]
+[2025-Nov-04 02:38:11.294585] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612626432000 [req_id=583145642685876992]
+[2025-Nov-04 02:38:11.294868] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=583145642685876992]
+[2025-Nov-04 02:38:11.294990] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=583145642685876992]
+Thrift: Tue Nov  4 02:38:11 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:38:11.305210] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:38:16.651048] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=49632681657193600, user=6T1]
+[2025-Nov-04 02:38:16.652288] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612648374272 [req_id=49632681657193600]
+[2025-Nov-04 02:38:16.652358] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=49632681657193600]
+[2025-Nov-04 02:38:16.652628] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=49632681657193600]
+Thrift: Tue Nov  4 02:38:16 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:38:16.697315] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:38:22.068837] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=381277929965349568, user=6T1]
+[2025-Nov-04 02:38:22.071010] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612670570496 [req_id=381277929965349568]
+[2025-Nov-04 02:38:22.071135] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=381277929965349568]
+[2025-Nov-04 02:38:22.071432] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=381277929965349568]
+Thrift: Tue Nov  4 02:38:22 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:38:22.081096] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:38:27.432013] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1067624720982697984, user=6T1]
+[2025-Nov-04 02:38:27.433013] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612692533248 [req_id=1067624720982697984]
+[2025-Nov-04 02:38:27.433089] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1067624720982697984]
+[2025-Nov-04 02:38:27.433196] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1067624720982697984]
+Thrift: Tue Nov  4 02:38:27 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:38:27.444374] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:38:32.785485] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=880926622932635648, user=6T1]
+[2025-Nov-04 02:38:32.786573] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612714463232 [req_id=880926622932635648]
+[2025-Nov-04 02:38:32.786671] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=880926622932635648]
+[2025-Nov-04 02:38:32.786712] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=880926622932635648]
+Thrift: Tue Nov  4 02:38:32 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:38:32.797380] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:38:38.143575] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=512962222716264704, user=6T1]
+[2025-Nov-04 02:38:38.145227] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612736409600 [req_id=512962222716264704]
+[2025-Nov-04 02:38:38.145574] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=512962222716264704]
+[2025-Nov-04 02:38:38.146161] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=512962222716264704]
+Thrift: Tue Nov  4 02:38:38 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:38:38.194828] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:38:43.534043] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=356178157890256128, user=6T1]
+[2025-Nov-04 02:38:43.535130] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612758487040 [req_id=356178157890256128]
+[2025-Nov-04 02:38:43.535201] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=356178157890256128]
+[2025-Nov-04 02:38:43.535485] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=356178157890256128]
+Thrift: Tue Nov  4 02:38:43 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:38:43.546450] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:38:48.890902] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=67580819764318728, user=6T1]
+[2025-Nov-04 02:38:48.892075] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612780429312 [req_id=67580819764318728]
+[2025-Nov-04 02:38:48.892165] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=67580819764318728]
+[2025-Nov-04 02:38:48.892347] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=67580819764318728]
+Thrift: Tue Nov  4 02:38:48 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:38:48.902721] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:38:54.245475] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=97270648639619936, user=6T1]
+[2025-Nov-04 02:38:54.247746] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612802367488 [req_id=97270648639619936]
+[2025-Nov-04 02:38:54.247887] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=97270648639619936]
+[2025-Nov-04 02:38:54.247926] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=97270648639619936]
+Thrift: Tue Nov  4 02:38:54 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:38:54.258653] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:38:59.608196] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=807402015050662912, user=6T1]
+[2025-Nov-04 02:38:59.609327] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612824330240 [req_id=807402015050662912]
+[2025-Nov-04 02:38:59.609470] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=807402015050662912]
+[2025-Nov-04 02:38:59.609621] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=807402015050662912]
+Thrift: Tue Nov  4 02:38:59 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:38:59.620425] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:39:04.961356] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=740319412332085376, user=6T1]
+[2025-Nov-04 02:39:04.962870] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612846256128 [req_id=740319412332085376]
+[2025-Nov-04 02:39:04.962958] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=740319412332085376]
+[2025-Nov-04 02:39:04.962995] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=740319412332085376]
+Thrift: Tue Nov  4 02:39:04 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:39:04.973524] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:39:10.321871] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=545359617698005184, user=6T1]
+[2025-Nov-04 02:39:10.324925] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612868218880 [req_id=545359617698005184]
+[2025-Nov-04 02:39:10.325026] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=545359617698005184]
+[2025-Nov-04 02:39:10.325059] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=545359617698005184]
+Thrift: Tue Nov  4 02:39:10 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:39:10.336428] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:39:15.693635] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=262030254257695712, user=6T1]
+[2025-Nov-04 02:39:15.695131] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612890214400 [req_id=262030254257695712]
+[2025-Nov-04 02:39:15.695203] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=262030254257695712]
+[2025-Nov-04 02:39:15.695234] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=262030254257695712]
+Thrift: Tue Nov  4 02:39:15 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:39:15.705171] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:39:21.071330] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=469765728261147328, user=6T1]
+[2025-Nov-04 02:39:21.072439] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612912242688 [req_id=469765728261147328]
+[2025-Nov-04 02:39:21.072520] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=469765728261147328]
+[2025-Nov-04 02:39:21.072577] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=469765728261147328]
+Thrift: Tue Nov  4 02:39:21 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:39:21.083239] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:39:26.427722] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=621409913338132992, user=6T1]
+[2025-Nov-04 02:39:26.429705] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612934184960 [req_id=621409913338132992]
+[2025-Nov-04 02:39:26.429939] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=621409913338132992]
+[2025-Nov-04 02:39:26.430074] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=621409913338132992]
+Thrift: Tue Nov  4 02:39:26 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:39:26.440176] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:39:31.796042] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=608693152229368448, user=6T1]
+[2025-Nov-04 02:39:31.797285] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612956168192 [req_id=608693152229368448]
+[2025-Nov-04 02:39:31.797353] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=608693152229368448]
+[2025-Nov-04 02:39:31.797384] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=608693152229368448]
+Thrift: Tue Nov  4 02:39:31 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:39:31.808480] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:39:37.153832] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=568868233543992960, user=6T1]
+[2025-Nov-04 02:39:37.154938] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614612978114560 [req_id=568868233543992960]
+[2025-Nov-04 02:39:37.155068] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=568868233543992960]
+[2025-Nov-04 02:39:37.155133] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=568868233543992960]
+Thrift: Tue Nov  4 02:39:37 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:39:37.165922] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:39:42.505725] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=554069225729385920, user=6T1]
+[2025-Nov-04 02:39:42.507533] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613000040448 [req_id=554069225729385920]
+[2025-Nov-04 02:39:42.508484] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=554069225729385920]
+[2025-Nov-04 02:39:42.508565] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=554069225729385920]
+Thrift: Tue Nov  4 02:39:42 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:39:42.517893] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:39:47.850613] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=295392769934844032, user=6T1]
+[2025-Nov-04 02:39:47.851832] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613021929472 [req_id=295392769934844032]
+[2025-Nov-04 02:39:47.851932] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=295392769934844032]
+[2025-Nov-04 02:39:47.851970] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=295392769934844032]
+Thrift: Tue Nov  4 02:39:47 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:39:47.862533] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:39:53.205421] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=369901256175094912, user=6T1]
+[2025-Nov-04 02:39:53.206457] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613043863552 [req_id=369901256175094912]
+[2025-Nov-04 02:39:53.206537] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=369901256175094912]
+[2025-Nov-04 02:39:53.206790] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=369901256175094912]
+Thrift: Tue Nov  4 02:39:53 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:39:53.217565] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:39:58.575237] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=567917501804868096, user=6T1]
+[2025-Nov-04 02:39:58.577729] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613065863168 [req_id=567917501804868096]
+[2025-Nov-04 02:39:58.577994] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=567917501804868096]
+[2025-Nov-04 02:39:58.578108] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=567917501804868096]
+Thrift: Tue Nov  4 02:39:58 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:39:58.589194] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:40:03.932117] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=277862390403038528, user=6T1]
+[2025-Nov-04 02:40:03.933431] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613087801344 [req_id=277862390403038528]
+[2025-Nov-04 02:40:03.933515] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=277862390403038528]
+[2025-Nov-04 02:40:03.934063] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=277862390403038528]
+Thrift: Tue Nov  4 02:40:03 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:40:03.944276] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:40:09.338462] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=458729718110049280, user=6T1]
+[2025-Nov-04 02:40:09.339943] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613109944320 [req_id=458729718110049280]
+[2025-Nov-04 02:40:09.340109] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=458729718110049280]
+[2025-Nov-04 02:40:09.340252] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=458729718110049280]
+Thrift: Tue Nov  4 02:40:09 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:40:09.350906] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:40:14.711189] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=987849221007634432, user=6T1]
+[2025-Nov-04 02:40:14.713618] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613131956224 [req_id=987849221007634432]
+[2025-Nov-04 02:40:14.713700] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=987849221007634432]
+[2025-Nov-04 02:40:14.713741] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=987849221007634432]
+Thrift: Tue Nov  4 02:40:14 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:40:14.723489] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:40:20.071951] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=183429771605737504, user=6T1]
+[2025-Nov-04 02:40:20.074324] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613153910784 [req_id=183429771605737504]
+[2025-Nov-04 02:40:20.074496] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=183429771605737504]
+[2025-Nov-04 02:40:20.074561] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=183429771605737504]
+Thrift: Tue Nov  4 02:40:20 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:40:20.085634] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:40:25.440880] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=621503317240843264, user=6T1]
+[2025-Nov-04 02:40:25.442382] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613175898112 [req_id=621503317240843264]
+[2025-Nov-04 02:40:25.442464] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=621503317240843264]
+[2025-Nov-04 02:40:25.442496] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=621503317240843264]
+Thrift: Tue Nov  4 02:40:25 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:40:25.453129] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:40:30.786678] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=99627481336325328, user=6T1]
+[2025-Nov-04 02:40:30.788456] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613197799424 [req_id=99627481336325328]
+[2025-Nov-04 02:40:30.788524] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=99627481336325328]
+[2025-Nov-04 02:40:30.788552] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=99627481336325328]
+Thrift: Tue Nov  4 02:40:30 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:40:30.799033] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:40:36.158282] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=50311647661061920, user=6T1]
+[2025-Nov-04 02:40:36.159360] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613219799040 [req_id=50311647661061920]
+[2025-Nov-04 02:40:36.159458] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=50311647661061920]
+[2025-Nov-04 02:40:36.159498] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=50311647661061920]
+Thrift: Tue Nov  4 02:40:36 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:40:36.170876] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:40:41.554723] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=834615302737750912, user=6T1]
+[2025-Nov-04 02:40:41.555935] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613241901056 [req_id=834615302737750912]
+[2025-Nov-04 02:40:41.556094] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=834615302737750912]
+[2025-Nov-04 02:40:41.556167] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=834615302737750912]
+Thrift: Tue Nov  4 02:40:41 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:40:41.567332] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:40:46.904940] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=994237190236164480, user=6T1]
+[2025-Nov-04 02:40:46.906985] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613263818752 [req_id=994237190236164480]
+[2025-Nov-04 02:40:46.907082] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=994237190236164480]
+[2025-Nov-04 02:40:46.907292] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=994237190236164480]
+Thrift: Tue Nov  4 02:40:46 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:40:46.917263] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:40:52.262415] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=835839967178019456, user=6T1]
+[2025-Nov-04 02:40:52.263608] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613285761024 [req_id=835839967178019456]
+[2025-Nov-04 02:40:52.264335] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=835839967178019456]
+[2025-Nov-04 02:40:52.264398] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=835839967178019456]
+Thrift: Tue Nov  4 02:40:52 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:40:52.275094] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:40:57.627990] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=362567975226671680, user=6T1]
+[2025-Nov-04 02:40:57.629111] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613307736064 [req_id=362567975226671680]
+[2025-Nov-04 02:40:57.629205] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=362567975226671680]
+[2025-Nov-04 02:40:57.629261] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=362567975226671680]
+Thrift: Tue Nov  4 02:40:57 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:40:57.640267] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:41:02.980280] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=380952451754528704, user=6T1]
+[2025-Nov-04 02:41:02.982261] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613329661952 [req_id=380952451754528704]
+[2025-Nov-04 02:41:02.982489] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=380952451754528704]
+[2025-Nov-04 02:41:02.983187] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=380952451754528704]
+Thrift: Tue Nov  4 02:41:02 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:41:02.993555] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:41:08.349699] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=742173434684984064, user=6T1]
+[2025-Nov-04 02:41:08.351368] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613351657472 [req_id=742173434684984064]
+[2025-Nov-04 02:41:08.351488] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=742173434684984064]
+[2025-Nov-04 02:41:08.351554] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=742173434684984064]
+Thrift: Tue Nov  4 02:41:08 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:41:08.362256] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:41:13.699258] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=40335268309180032, user=6T1]
+[2025-Nov-04 02:41:13.700236] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613373562880 [req_id=40335268309180032]
+[2025-Nov-04 02:41:13.700300] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=40335268309180032]
+[2025-Nov-04 02:41:13.700328] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=40335268309180032]
+Thrift: Tue Nov  4 02:41:13 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:41:13.711319] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:41:19.064938] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=349793454579089152, user=6T1]
+[2025-Nov-04 02:41:19.066984] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613395546112 [req_id=349793454579089152]
+[2025-Nov-04 02:41:19.067312] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=349793454579089152]
+[2025-Nov-04 02:41:19.068011] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=349793454579089152]
+Thrift: Tue Nov  4 02:41:19 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:41:19.078083] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:41:24.428062] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=213417604792915680, user=6T1]
+[2025-Nov-04 02:41:24.429244] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613417508864 [req_id=213417604792915680]
+[2025-Nov-04 02:41:24.429737] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=213417604792915680]
+[2025-Nov-04 02:41:24.429808] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=213417604792915680]
+Thrift: Tue Nov  4 02:41:24 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:41:24.440352] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:41:29.782828] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=164093521329807392, user=6T1]
+[2025-Nov-04 02:41:29.784142] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613439442944 [req_id=164093521329807392]
+[2025-Nov-04 02:41:29.784279] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=164093521329807392]
+[2025-Nov-04 02:41:29.784939] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=164093521329807392]
+Thrift: Tue Nov  4 02:41:29 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:41:29.795394] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:41:35.145510] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1370108285527579, user=6T1]
+[2025-Nov-04 02:41:35.147540] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613461413888 [req_id=1370108285527579]
+[2025-Nov-04 02:41:35.148059] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1370108285527579]
+[2025-Nov-04 02:41:35.148107] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1370108285527579]
+Thrift: Tue Nov  4 02:41:35 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:41:35.158209] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:41:40.543999] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=765070642345096832, user=6T1]
+[2025-Nov-04 02:41:40.545015] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613483520000 [req_id=765070642345096832]
+[2025-Nov-04 02:41:40.545136] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=765070642345096832]
+[2025-Nov-04 02:41:40.545818] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=765070642345096832]
+Thrift: Tue Nov  4 02:41:40 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:41:40.560322] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:41:45.916936] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=681096751076001024, user=6T1]
+[2025-Nov-04 02:41:45.918111] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613505527808 [req_id=681096751076001024]
+[2025-Nov-04 02:41:45.918185] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=681096751076001024]
+[2025-Nov-04 02:41:45.918234] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=681096751076001024]
+Thrift: Tue Nov  4 02:41:45 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:41:45.928726] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:41:51.299125] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=99761097501741504, user=6T1]
+[2025-Nov-04 02:41:51.300934] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613527576576 [req_id=99761097501741504]
+[2025-Nov-04 02:41:51.301009] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=99761097501741504]
+[2025-Nov-04 02:41:51.301042] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=99761097501741504]
+Thrift: Tue Nov  4 02:41:51 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:41:51.311350] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:41:56.651731] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=39356739793378456, user=6T1]
+[2025-Nov-04 02:41:56.652622] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613549498368 [req_id=39356739793378456]
+[2025-Nov-04 02:41:56.652688] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=39356739793378456]
+[2025-Nov-04 02:41:56.652719] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=39356739793378456]
+Thrift: Tue Nov  4 02:41:56 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:41:56.709842] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:42:02.055090] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=90383566011905616, user=6T1]
+[2025-Nov-04 02:42:02.056070] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613571629056 [req_id=90383566011905616]
+[2025-Nov-04 02:42:02.056520] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=90383566011905616]
+[2025-Nov-04 02:42:02.056561] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=90383566011905616]
+Thrift: Tue Nov  4 02:42:02 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:42:02.067031] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:42:07.421605] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=383005895281596672, user=6T1]
+[2025-Nov-04 02:42:07.423516] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613593616384 [req_id=383005895281596672]
+[2025-Nov-04 02:42:07.423592] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=383005895281596672]
+[2025-Nov-04 02:42:07.423623] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=383005895281596672]
+Thrift: Tue Nov  4 02:42:07 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:42:07.433507] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:42:12.771409] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=3956494493877279, user=6T1]
+[2025-Nov-04 02:42:12.772431] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613615525888 [req_id=3956494493877279]
+[2025-Nov-04 02:42:12.772503] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=3956494493877279]
+[2025-Nov-04 02:42:12.772701] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=3956494493877279]
+Thrift: Tue Nov  4 02:42:12 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:42:12.783928] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:42:18.167480] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=377703886126169344, user=6T1]
+[2025-Nov-04 02:42:18.169081] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613637627904 [req_id=377703886126169344]
+[2025-Nov-04 02:42:18.169156] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=377703886126169344]
+[2025-Nov-04 02:42:18.169191] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=377703886126169344]
+Thrift: Tue Nov  4 02:42:18 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:42:18.180279] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:42:23.533496] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=2333975612438379, user=6T1]
+[2025-Nov-04 02:42:23.535719] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613659611136 [req_id=2333975612438379]
+[2025-Nov-04 02:42:23.535810] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=2333975612438379]
+[2025-Nov-04 02:42:23.535843] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=2333975612438379]
+Thrift: Tue Nov  4 02:42:23 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:42:23.546157] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:42:28.894091] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=808433349636272256, user=6T1]
+[2025-Nov-04 02:42:28.895221] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613681565696 [req_id=808433349636272256]
+[2025-Nov-04 02:42:28.895628] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=808433349636272256]
+[2025-Nov-04 02:42:28.895706] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=808433349636272256]
+Thrift: Tue Nov  4 02:42:28 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:42:28.907494] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:42:34.260486] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=400287344823273344, user=6T1]
+[2025-Nov-04 02:42:34.261663] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613703544832 [req_id=400287344823273344]
+[2025-Nov-04 02:42:34.261730] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=400287344823273344]
+[2025-Nov-04 02:42:34.261777] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=400287344823273344]
+Thrift: Tue Nov  4 02:42:34 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:42:34.272476] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:42:39.623305] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1037238602912521984, user=6T1]
+[2025-Nov-04 02:42:39.625575] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613725515776 [req_id=1037238602912521984]
+[2025-Nov-04 02:42:39.625650] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1037238602912521984]
+[2025-Nov-04 02:42:39.625680] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1037238602912521984]
+Thrift: Tue Nov  4 02:42:39 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:42:39.635789] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:42:44.993687] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=111354424199240272, user=6T1]
+[2025-Nov-04 02:42:44.994840] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613747507200 [req_id=111354424199240272]
+[2025-Nov-04 02:42:44.994914] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=111354424199240272]
+[2025-Nov-04 02:42:44.995044] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=111354424199240272]
+Thrift: Tue Nov  4 02:42:45 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:42:45.006025] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:42:50.346608] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=96572983297122880, user=6T1]
+[2025-Nov-04 02:42:50.348239] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613769433088 [req_id=96572983297122880]
+[2025-Nov-04 02:42:50.348338] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=96572983297122880]
+[2025-Nov-04 02:42:50.348373] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=96572983297122880]
+Thrift: Tue Nov  4 02:42:50 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:42:50.359381] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:42:55.711047] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=345732502409158400, user=6T1]
+[2025-Nov-04 02:42:55.713338] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613791412224 [req_id=345732502409158400]
+[2025-Nov-04 02:42:55.713417] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=345732502409158400]
+[2025-Nov-04 02:42:55.713462] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=345732502409158400]
+Thrift: Tue Nov  4 02:42:55 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:42:55.723221] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:43:01.085449] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=58303401091715592, user=6T1]
+[2025-Nov-04 02:43:01.086620] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613813420032 [req_id=58303401091715592]
+[2025-Nov-04 02:43:01.086969] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=58303401091715592]
+[2025-Nov-04 02:43:01.087014] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=58303401091715592]
+Thrift: Tue Nov  4 02:43:01 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:43:01.098604] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:43:06.471000] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1068884054651900672, user=6T1]
+[2025-Nov-04 02:43:06.472195] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613835476992 [req_id=1068884054651900672]
+[2025-Nov-04 02:43:06.472525] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1068884054651900672]
+[2025-Nov-04 02:43:06.472577] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1068884054651900672]
+Thrift: Tue Nov  4 02:43:06 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:43:06.482972] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:43:11.826705] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=302142887289304128, user=6T1]
+[2025-Nov-04 02:43:11.829009] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613857419264 [req_id=302142887289304128]
+[2025-Nov-04 02:43:11.829072] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=302142887289304128]
+[2025-Nov-04 02:43:11.829368] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=302142887289304128]
+Thrift: Tue Nov  4 02:43:11 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:43:11.838544] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:43:17.178077] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=653127953587139584, user=6T1]
+[2025-Nov-04 02:43:17.179176] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613879336960 [req_id=653127953587139584]
+[2025-Nov-04 02:43:17.179270] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=653127953587139584]
+[2025-Nov-04 02:43:17.179306] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=653127953587139584]
+Thrift: Tue Nov  4 02:43:17 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:43:17.190032] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:43:22.552276] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=659456856416476416, user=6T1]
+[2025-Nov-04 02:43:22.553498] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613901348864 [req_id=659456856416476416]
+[2025-Nov-04 02:43:22.553790] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=659456856416476416]
+[2025-Nov-04 02:43:22.553851] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=659456856416476416]
+Thrift: Tue Nov  4 02:43:22 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:43:22.564160] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:43:27.981602] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=190186638330501888, user=6T1]
+[2025-Nov-04 02:43:27.983719] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613923590144 [req_id=190186638330501888]
+[2025-Nov-04 02:43:27.983825] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=190186638330501888]
+[2025-Nov-04 02:43:27.983886] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=190186638330501888]
+Thrift: Tue Nov  4 02:43:27 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:43:27.994176] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:43:33.346096] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=1035170283374938496, user=6T1]
+[2025-Nov-04 02:43:33.348030] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613945561088 [req_id=1035170283374938496]
+[2025-Nov-04 02:43:33.348100] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=1035170283374938496]
+[2025-Nov-04 02:43:33.348130] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=1035170283374938496]
+Thrift: Tue Nov  4 02:43:33 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:43:33.358614] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:43:38.702603] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=760714338346952704, user=6T1]
+[2025-Nov-04 02:43:38.703803] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613967499264 [req_id=760714338346952704]
+[2025-Nov-04 02:43:38.704042] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=760714338346952704]
+[2025-Nov-04 02:43:38.704109] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=760714338346952704]
+Thrift: Tue Nov  4 02:43:38 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:43:38.715065] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:43:44.046849] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=755472501432920576, user=6T1]
+[2025-Nov-04 02:43:44.048936] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614613989392384 [req_id=755472501432920576]
+[2025-Nov-04 02:43:44.049014] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=755472501432920576]
+[2025-Nov-04 02:43:44.049044] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=755472501432920576]
+Thrift: Tue Nov  4 02:43:44 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:43:44.059800] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:43:49.388825] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=814069502116281216, user=6T1]
+[2025-Nov-04 02:43:49.390240] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614614011269120 [req_id=814069502116281216]
+[2025-Nov-04 02:43:49.390358] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=814069502116281216]
+[2025-Nov-04 02:43:49.390540] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=814069502116281216]
+Thrift: Tue Nov  4 02:43:49 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:43:49.401060] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:43:54.751007] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=956515868071313408, user=6T1]
+[2025-Nov-04 02:43:54.753010] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614614033235968 [req_id=956515868071313408]
+[2025-Nov-04 02:43:54.753263] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=956515868071313408]
+[2025-Nov-04 02:43:54.753312] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=956515868071313408]
+Thrift: Tue Nov  4 02:43:54 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:43:54.763632] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:44:00.110501] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=929687883810540672, user=6T1]
+[2025-Nov-04 02:44:00.113005] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614614055190528 [req_id=929687883810540672]
+[2025-Nov-04 02:44:00.113325] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=929687883810540672]
+[2025-Nov-04 02:44:00.113371] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=929687883810540672]
+Thrift: Tue Nov  4 02:44:00 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:44:00.123200] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:44:05.461533] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=718659085018580864, user=6T1]
+[2025-Nov-04 02:44:05.462589] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614614077104128 [req_id=718659085018580864]
+[2025-Nov-04 02:44:05.462660] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=718659085018580864]
+[2025-Nov-04 02:44:05.462871] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=718659085018580864]
+Thrift: Tue Nov  4 02:44:05 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:44:05.473648] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:44:10.828968] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=719590716102227840, user=6T1]
+[2025-Nov-04 02:44:10.830194] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614614099087360 [req_id=719590716102227840]
+[2025-Nov-04 02:44:10.830489] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=719590716102227840]
+[2025-Nov-04 02:44:10.830540] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=719590716102227840]
+Thrift: Tue Nov  4 02:44:10 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:44:10.842072] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:44:16.239862] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=652194678654203648, user=6T1]
+[2025-Nov-04 02:44:16.241581] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614614121254912 [req_id=652194678654203648]
+[2025-Nov-04 02:44:16.243078] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=652194678654203648]
+[2025-Nov-04 02:44:16.243127] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=652194678654203648]
+Thrift: Tue Nov  4 02:44:16 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:44:16.252181] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:44:21.596876] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=50542554834967744, user=6T1]
+[2025-Nov-04 02:44:21.598561] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614614143197184 [req_id=50542554834967744]
+[2025-Nov-04 02:44:21.598643] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=50542554834967744]
+[2025-Nov-04 02:44:21.598678] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=50542554834967744]
+Thrift: Tue Nov  4 02:44:21 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:44:21.608696] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:44:26.960656] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=954292415944209280, user=6T1]
+[2025-Nov-04 02:44:26.961919] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614614165164032 [req_id=954292415944209280]
+[2025-Nov-04 02:44:26.961993] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=954292415944209280]
+[2025-Nov-04 02:44:26.962171] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=954292415944209280]
+Thrift: Tue Nov  4 02:44:26 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:44:26.973033] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:44:32.316268] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=25348806773777944, user=6T1]
+[2025-Nov-04 02:44:32.318782] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614614187106304 [req_id=25348806773777944]
+[2025-Nov-04 02:44:32.318944] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=25348806773777944]
+[2025-Nov-04 02:44:32.318984] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=25348806773777944]
+Thrift: Tue Nov  4 02:44:32 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:44:32.328610] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:44:37.677450] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=287410446329323840, user=6T1]
+[2025-Nov-04 02:44:37.678485] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614614209060864 [req_id=287410446329323840]
+[2025-Nov-04 02:44:37.678642] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=287410446329323840]
+[2025-Nov-04 02:44:37.678681] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=287410446329323840]
+Thrift: Tue Nov  4 02:44:37 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:44:37.690085] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:44:43.039903] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=29810826988251264, user=6T1]
+[2025-Nov-04 02:44:43.041135] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614614231023616 [req_id=29810826988251264]
+[2025-Nov-04 02:44:43.041214] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=29810826988251264]
+[2025-Nov-04 02:44:43.041274] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=29810826988251264]
+Thrift: Tue Nov  4 02:44:43 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:44:43.052308] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:44:48.390708] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=932923357911225088, user=6T1]
+[2025-Nov-04 02:44:48.392812] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614614252945408 [req_id=932923357911225088]
+[2025-Nov-04 02:44:48.393428] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=932923357911225088]
+[2025-Nov-04 02:44:48.393508] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=932923357911225088]
+Thrift: Tue Nov  4 02:44:48 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:44:48.403414] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:44:53.752155] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=582597629561549056, user=6T1]
+[2025-Nov-04 02:44:53.753075] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614614274899968 [req_id=582597629561549056]
+[2025-Nov-04 02:44:53.753313] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=582597629561549056]
+[2025-Nov-04 02:44:53.753352] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=582597629561549056]
+Thrift: Tue Nov  4 02:44:53 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:44:53.764536] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:44:59.099940] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=97968371877546336, user=6T1]
+[2025-Nov-04 02:44:59.101212] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614614296805376 [req_id=97968371877546336]
+[2025-Nov-04 02:44:59.101317] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=97968371877546336]
+[2025-Nov-04 02:44:59.101375] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=97968371877546336]
+Thrift: Tue Nov  4 02:44:59 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:44:59.112443] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:45:04.445350] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=549357523142860544, user=6T1]
+[2025-Nov-04 02:45:04.447442] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614614318706688 [req_id=549357523142860544]
+[2025-Nov-04 02:45:04.447599] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=549357523142860544]
+[2025-Nov-04 02:45:04.447666] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=549357523142860544]
+Thrift: Tue Nov  4 02:45:04 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:45:04.457586] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
+[2025-Nov-04 02:45:09.797334] <info>: (ComposePostHandler.h:372:ComposePost) start process compose post request [req_id=10895415147059416, user=6T1]
+[2025-Nov-04 02:45:09.798732] <info>: (ComposePostHandler.h:402:ComposePost) get unique id: 7008614614340624384 [req_id=10895415147059416]
+[2025-Nov-04 02:45:09.798889] <info>: (ComposePostHandler.h:405:ComposePost) get creator info [req_id=10895415147059416]
+[2025-Nov-04 02:45:09.799159] <info>: (ComposePostHandler.h:408:ComposePost) get media info, media count: 0 [req_id=10895415147059416]
+Thrift: Tue Nov  4 02:45:09 2025 TSocket::open() getaddrinfo() <Host: text-service Port: 9090>Name or service not known
+[2025-Nov-04 02:45:09.810554] <error>: (ClientPool.h:114:Pop) Failed to connect text-service-client
