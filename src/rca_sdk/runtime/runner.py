@@ -162,5 +162,5 @@ def build_runner(settings: Settings | None = None) -> Runner:
             log_truncation_backstop_cap=settings.log_truncation_backstop_cap,
             post_trigger_wait_sec=settings.post_trigger_wait_sec,
         ),
-        transport=TransportClient(settings.collect_endpoint),
+        transport=TransportClient(settings.collect_endpoint, api_key=settings.api_key),
     )

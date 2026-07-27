@@ -10,6 +10,9 @@ class Settings(BaseSettings):
 
     # 전송 대상
     collect_endpoint: str = "http://localhost:8000/ingest"
+    # FastAPI /ingest 인증 키(X-API-Key 헤더). 서버의 INGEST_API_KEYS 와 같은 값을 쓴다.
+    # 비어 있으면 헤더를 붙이지 않는다 — 서버가 키를 요구하지 않는 동안에도 그대로 동작한다.
+    api_key: str = ""
 
     # 관측 루프
     loop_interval_sec: int = 30
