@@ -22,17 +22,23 @@ class Transport(ABC):
 
 
 class TransportClient(Transport):
-    def __init__(self, endpoint: str, timeout: float = 10.0) -> None:
+    def __init__(self, endpoint: str, timeout: float = 10.0, api_key: str = "") -> None:
         self.endpoint = endpoint
         self.timeout = timeout
+        self.api_key = api_key
 
     def send(self, bundle: SnapshotBundle) -> SubmissionResult:
-        # TODO: 재시도/백오프, 인증 — 서버팀과 미확정 (docs/api-contract.md).
+        # TODO: 재시도/백오프 — 서버팀과 미확정 (docs/api-contract.md).
+        headers = {"Content-Type": "application/json"}
+        # 키 미설정이면 헤더를 붙이지 않는다(빈 값 전송 아님). 서버도 키 미설정 시 통과시키는
+        # 단계적 전환이라, 양쪽 어느 순서로 적용해도 전송이 끊기지 않는다.
+        if self.api_key:
+            headers["X-API-Key"] = self.api_key
         try:
             resp = httpx.post(
                 self.endpoint,
                 content=bundle.model_dump_json(by_alias=True),
-                headers={"Content-Type": "application/json"},
+                headers=headers,
                 timeout=self.timeout,
             )
             resp.raise_for_status()

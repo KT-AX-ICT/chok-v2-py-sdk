@@ -89,3 +89,30 @@ def test_send_treats_non_dict_response_as_empty(monkeypatch):
     result = TransportClient("http://x/ingest").send(_bundle())
     assert result.accepted is True  # data.get 기본값(True)로 떨어짐
     assert result.job_id is None
+
+
+def _capture_headers(monkeypatch) -> dict:
+    """httpx.post 에 넘어간 헤더를 담아 돌려준다."""
+    seen: dict = {}
+
+    def fake_post(*args, **kwargs):
+        seen["headers"] = kwargs.get("headers")
+        return _FakeResponse(201, {"accepted": True, "job_id": 1})
+
+    monkeypatch.setattr(httpx, "post", fake_post)
+    return seen
+
+
+def test_send_attaches_api_key_header(monkeypatch):
+    # 서버(FastAPI)가 INGEST_API_KEYS 로 검증하는 헤더 — 키가 있으면 반드시 실린다.
+    seen = _capture_headers(monkeypatch)
+    TransportClient("http://x/ingest", api_key="k3y-value").send(_bundle())
+    assert seen["headers"]["X-API-Key"] == "k3y-value"
+
+
+def test_send_omits_api_key_header_when_unset(monkeypatch):
+    # 키 미설정이면 빈 값이 아니라 헤더 자체를 붙이지 않는다. 서버도 키 미설정 시 통과시키는
+    # 단계적 전환이라, 양쪽 어느 순서로 적용해도 전송이 끊기지 않는다.
+    seen = _capture_headers(monkeypatch)
+    TransportClient("http://x/ingest").send(_bundle())
+    assert "X-API-Key" not in seen["headers"]

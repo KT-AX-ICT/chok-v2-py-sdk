@@ -7,8 +7,17 @@ SDK `transport.client` 가 스냅샷 번들을 POST 하는 인터페이스. **�
 ```
 POST /ingest
 Content-Type: application/json
+X-API-Key: <공유 API 키>      # RCA_API_KEY 설정 시에만 부착
 Body: SnapshotBundle (schemas/snapshot.py 직렬화)
 ```
+
+## 인증 (확정 2026-07-27)
+
+공유 API 키를 `X-API-Key` 헤더로 보낸다. 서버는 `INGEST_API_KEYS`(콤마 구분 복수 허용)와 대조해 불일치·부재 시 **401**을 준다. SDK 쪽 설정은 `RCA_API_KEY`이며, **값은 서버와 동일**하고 이름만 각 저장소의 설정 규칙을 따른다.
+
+양쪽 모두 **미설정 시 통과**하는 단계적 전환이다 — SDK는 키가 없으면 헤더를 붙이지 않고(빈 값 전송 아님), 서버는 키가 없으면 검증하지 않는다. 덕분에 SDK·서버 적용 순서가 어긋나도 전송이 끊기지 않는다. 다만 **서버가 키를 요구하기 전에 SDK 적용을 끝내야** 한다 — 반대면 그 사이 전송이 전부 401이 된다.
+
+키 교체는 서버에 `old,new`를 동시에 열어둔 구간에서 SDK를 갱신하면 무중단이다. 서버 측 설계·절차: chok-v2-ai-backend `docs/ingest-api-key-auth-design.md`, `docs/server-auth-rollout.md`.
 
 ## 응답 (잠정)
 
@@ -58,4 +67,4 @@ Body: SnapshotBundle (schemas/snapshot.py 직렬화)
 레벨과 `service_start`/`connection_error` 이벤트, trigger 가 지목한 서비스는 절대 안 잘리므로
 이 신호들은 truncate 여부와 무관하게 항상 완전하다.
 
-> TODO: 인증, 재시도/멱등키, 에러 코드 규약 확정.
+> TODO: 재시도/멱등키, 에러 코드 규약 확정. (인증은 위 "인증" 절로 확정)
