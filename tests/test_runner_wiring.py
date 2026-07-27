@@ -46,6 +46,12 @@ def test_buffer_uses_configured_retention(source_root):
     assert runner.buffer.retention_sec == 240
 
 
+def test_snapshot_uses_configured_post_trigger_wait_sec(source_root):
+    # ADR-001: post 창은 config 의 post_trigger_wait_sec 를 러너가 SnapshotManager 에 주입해야 한다.
+    runner = build_runner(Settings(source_root=str(source_root), post_trigger_wait_sec=300))
+    assert runner.snapshot._post_trigger_wait_sec == 300
+
+
 def test_normalizers_get_expected_services(source_root):
     settings = Settings(source_root=str(source_root), expected_services=["media", "nginx"])
     runner = build_runner(settings)
