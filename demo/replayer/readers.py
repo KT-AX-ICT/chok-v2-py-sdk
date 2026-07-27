@@ -106,7 +106,7 @@ def read_nginx(path: str | Path) -> Iterator[Record]:
         if m:
             last_ts = _parse(m.group(1), (_NGINX_FMT,))
         elif last_ts is None:
-            raise ValueError(f"{path}: nginx 시각을 찾지 못함: {line[:80]!r}")
+            raise ValueError(f"{path}: 시각 없는 첫 줄: {line[:80]!r}")
         yield Record(last_ts, line)
 
 
