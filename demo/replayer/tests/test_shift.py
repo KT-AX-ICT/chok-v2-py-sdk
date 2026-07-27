@@ -30,7 +30,7 @@ TRACE_LAG = {"Perf_CPU_Contention": 126.3, "Svc_Kill_Media": 178.7, "Code_Stop_M
 def scen_dir(modality: str, prefix: str) -> str:
     hits = glob.glob(f"datasets/sn/{modality}_data/{prefix}_*/")
     if not hits:
-        pytest.skip(f"데이터셋 없음: {modality}/{prefix} (MVP 3종만 커밋됨)")
+        pytest.skip(f"데이터셋 없음: {modality}/{prefix} (커밋 범위는 datasets/sn/README 참조)")
     return hits[0]
 
 
@@ -139,6 +139,12 @@ def test_boost_without_micros_stays_without_micros():
 def test_line_without_timestamp_passes_through():
     line = "    at SomeStackFrame(foo.cc:12)\n"
     assert shift_log_line(line, datetime(2026, 7, 16, tzinfo=UTC)) == line
+
+
+def test_nginx_line_without_timestamp_passes_through():
+    """v1(code_user) 의 Lua 스택 트레이스백 연속 줄 — 치환할 시각이 없어 그대로 나간다."""
+    line = "\tcoroutine 0:\n"
+    assert shift_nginx_line(line, datetime(2026, 7, 16, tzinfo=UTC)) == line
 
 
 def test_thrift_pads_day_with_space():

@@ -41,8 +41,10 @@ datasets/sn/{log,metric,trace}_data/<시나리오>_*/   ──읽기──▶  �
   ```
   이후 모든 명령은 `uv run <명령>` 으로 실행한다(가상환경 자동 활성). `uv run` 이 `uv.lock` 과
   자동으로 동기화하므로 매번 sync 를 먼저 부를 필요는 없다.
-- **데이터셋** — MVP 3종 시나리오의 log/metric/trace 는 저장소에 커밋돼 있어 클론만으로 돈다.
-  (나머지 시나리오·모달리티는 별도 공유. [datasets/sn/README](../../datasets/sn/README.md) 참조)
+- **데이터셋** — MVP(v0) 3종 시나리오의 log/metric/trace 는 저장소에 커밋돼 있어 클론만으로 돈다.
+  v1 로 추가된 2종(`code_text`, `code_user`)은 로컬 `datasets/sn` 에 데이터만 있으면 리플레이어가
+  바로 돌아가지만, git 커밋 범위 포함 여부는 별도 확정 사항이다. 현재 커밋 상태는
+  [datasets/sn/README](../../datasets/sn/README.md) 참조.
 - **반드시 저장소 루트에서 실행한다.** 경로(`var/`, `datasets/sn`)는 `.env`·`config.py` 위치가
   아니라 **작업 디렉터리(CWD) 기준**으로 풀린다. 다른 데서 띄우면 데이터를 못 찾고 실패한다
   (ADR-004 참조).
@@ -57,11 +59,13 @@ uv run python -m demo.replayer <시나리오명> [옵션]
 
 ### * 시나리오
 
-| 인자          | SN 결함군                  | 내용                          |
-|---------------|----------------------------|-------------------------------|
-| `cpu`         | `Perf_CPU_Contention`      | CPU 경합                      |
-| `kill_media`  | `Svc_Kill_Media`           | media 서비스 강제 종료        |
-| `code_media`  | `Code_Stop_MediaService`   | media 서비스 코드 결함 정지   |
+| 버전 | 인자          | SN 결함군                  | 내용                          |
+|------|---------------|-----------------------------|-------------------------------|
+| v0   | `cpu`         | `Perf_CPU_Contention`      | CPU 경합                      |
+| v0   | `kill_media`  | `Svc_Kill_Media`            | media 서비스 강제 종료        |
+| v0   | `code_media`  | `Code_Stop_MediaService`    | media 서비스 코드 결함 정지   |
+| v1   | `code_text`   | `Code_Stop_TextService`     | text 서비스 코드 결함 정지    |
+| v1   | `code_user`   | `Code_Stop_UserService`     | user 서비스 코드 결함 정지    |
 
 ### * 옵션
 

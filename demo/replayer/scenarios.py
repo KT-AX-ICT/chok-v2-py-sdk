@@ -15,6 +15,8 @@ SCENARIOS = {
     "cpu": "Perf_CPU_Contention",
     "kill_media": "Svc_Kill_Media",
     "code_media": "Code_Stop_MediaService",
+    "code_text": "Code_Stop_TextService",
+    "code_user": "Code_Stop_UserService",
 }
 
 

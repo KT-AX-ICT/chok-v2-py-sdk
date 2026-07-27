@@ -104,12 +104,19 @@ def read_nginx(path: str | Path) -> Iterator[Record]:
     """nginx error_log (`NginxThrift_.log`). 줄 맨 앞, 대괄호 없음 (계획 0-2).
 
     Perf_CPU / Svc_Kill 에서는 이 파일이 0바이트다 → 0건 (함정 2).
+
+    v1 시나리오(`Code_Stop_UserService`)에서 확인된 변형: RPC 접속 실패 시 nginx 가 Lua 스택
+    트레이스백을 여러 줄에 걸쳐 찍는데, 그 줄들은 맨 앞에 시각이 없다. `read_log` 의 THRIFT 연속
+    줄과 같은 취급 — 앞 레코드 시각을 물려받는다. 버리면 "누락 없음"(계획 0-5)이 깨진다.
     """
+    last_ts: datetime | None = None
     for line in _lines(Path(path)):
         m = NGINX.match(line)
-        if not m:
-            raise ValueError(f"{path}: nginx 시각을 찾지 못함: {line[:80]!r}")
-        yield Record(_parse(m.group(1), (_NGINX_FMT,)), line)
+        if m:
+            last_ts = _parse(m.group(1), (_NGINX_FMT,))
+        elif last_ts is None:
+            raise ValueError(f"{path}: 시각 없는 첫 줄: {line[:80]!r}")
+        yield Record(last_ts, line)
 
 
 def _csv_rows(path: Path, index: int) -> Iterator[Record]:
