@@ -71,7 +71,7 @@ def test_window_constants_match_configured_design():
     다른 테스트들은 PRE_SEC 을 import 해 쓰므로 값이 틀려도 통과한다(창 계산 로직만 검증).
     실제 초 수가 설계와 맞는지는 여기서만 깨진다.
 
-    현재는 앞뒤 대칭 180/180. Pre 를 210 으로 두는 비대칭 안은 검증 중이다(ADR-001).
+    앞뒤 대칭 180/180 으로 확정(ADR-001).
     """
     settings = Settings()
     assert PRE_SEC == 180
@@ -101,6 +101,14 @@ def test_register_opens_session_and_captures_pre():
     assert s.window_end == ANCHOR + timedelta(seconds=POST_SEC)
     assert s.triggered_by == {Modality.METRIC}
     assert len(s.pre.logs) == 1  # Pre 즉시 캡처됨
+
+
+def test_register_uses_injected_post_trigger_wait_sec():
+    # ADR-001: post 창은 config 의 post_trigger_wait_sec 로 조절 가능해야 한다 (러너가 주입).
+    buf = FakeBuffer()
+    m = SnapshotManager(post_trigger_wait_sec=300)
+    m.register_triggers([evidence(Modality.METRIC)], buf)
+    assert m._session.window_end == ANCHOR + timedelta(seconds=300)
 
 
 def test_register_uses_earliest_trigger_as_anchor():

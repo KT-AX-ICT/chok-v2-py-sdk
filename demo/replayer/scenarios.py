@@ -11,10 +11,12 @@ from dataclasses import dataclass
 from pathlib import Path
 
 # `ADR-004` 승계. 값은 SN 디렉터리 접두어.
+# Code_Stop_TextService 는 MediaService 와 동일해 편입하지 않았다.
 SCENARIOS = {
     "cpu": "Perf_CPU_Contention",
     "kill_media": "Svc_Kill_Media",
     "code_media": "Code_Stop_MediaService",
+    "code_user": "Code_Stop_UserService",
 }
 
 

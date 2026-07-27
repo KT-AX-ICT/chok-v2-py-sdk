@@ -99,6 +99,23 @@ def test_read_nginx_parses_error_log_format():
     assert records[0].line.startswith(records[0].ts.strftime("%Y/%m/%d %H:%M:%S"))
 
 
+def test_read_nginx_treats_untimestamped_lines_as_continuation(tmp_path):
+    # 실측(Code_Stop_UserService) — nginx 가 서비스를 직접 호출하다 실패하면 lua 스택
+    # 트레이스가 타임스탬프 없는 여러 줄로 뒤따른다. read_log 는 이미 이 경우 앞 레코드의
+    # 시각을 물려받는데(계획 0-5 "누락 없음"), read_nginx 는 예외를 던져 재생 전체가 멈췄다.
+    path = tmp_path / "NginxThrift_.log"
+    path.write_text(
+        "2025/11/04 02:03:17 [error] 10#10: *807 lua entry thread aborted: runtime error: "
+        "TTransportException: Could not connect to user-service:9090\n"
+        "stack traceback:\n"
+        "coroutine 0:\n"
+        "\t[C]: in function 'error'\n"
+    )
+    records = list(read_nginx(path))
+    assert len(records) == 4
+    assert all(r.ts == records[0].ts for r in records)
+
+
 def test_read_csv_row_count_matches_source_excluding_header():
     # 검증 — CSV 는 헤더 제외한 줄 수가 원본과 같아야 한다 (metric 15 + trace 1, 3종 전부)
     for prefix in SCENARIOS:

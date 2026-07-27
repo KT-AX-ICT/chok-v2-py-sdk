@@ -28,7 +28,7 @@ class SnapshotManager:
 
 - 동시에 세션 **1개**. 최초 트리거가 열고, 창이 닫힐 때까지 재트리거는 같은 세션에 누적. finalize 후 종료 → 다음 트리거는 새 세션. **한 인시던트 = 번들 1개.**
 - `window_start = anchor - 180초`, `window_end = anchor + 180초`(앞뒤 대칭). **재트리거로 연장·재anchor 안 함**(§2.5).
-- Pre를 210초로 두는 비대칭 안은 **보류·검증 중**이다. `anchor = 발단 + 탐지 지연`이라 지연이 Pre만 갉아먹는다는 논거인데, 실측 전이라 대칭을 유지한다. 경위와 철회된 근거는 [ADR-001 §비대칭 검토](ADR-001-snapshot-window.md) 참조.
+- Pre/Post 앞뒤 대칭 180/180으로 확정([ADR-001](ADR-001-snapshot-window.md)).
 - 재트리거는 `triggered_by`(발화 모달리티)에 누적. anchor·window·Pre는 최초 값 고정.
 
 ### 3. 반열림 창 — anchor 중복 방지
@@ -53,9 +53,9 @@ coverage(roster)를 Pre+Post로 접되 규칙은 버퍼의 윈도 집계와 동�
 `present`와 `record_count`가 **둘 다** 있어야 missing(파일 부재)과 empty(파일은 있고 0건)가 갈린다.
 coverage 비면 빈 dict.
 
-### 7. window 폭은 상수
+### 7. window 폭 — Post 만 설정화(2026-07-24)
 
-`PRE_SEC = POST_SEC = 180`(모듈 상수). config(`buffer_retention_sec`/`post_trigger_wait_sec`) 주입은 후속 — 현재 `SnapshotManager`에 주입 경로가 없어 두 값이 드리프트할 수 있고, 테스트가 상수와 config가 같은지 핀으로 고정한다.
+`PRE_SEC = POST_SEC = 180`(모듈 상수, 기본값). `post_trigger_wait_sec`는 `Settings → build_runner() → SnapshotManager(post_trigger_wait_sec=...)`로 주입되어 `window_end = anchor + post_trigger_wait_sec`에 쓰인다. `PRE_SEC`(`window_start`)은 대칭 180으로 확정([ADR-001](ADR-001-snapshot-window.md))이라 상수 그대로 둔다. `buffer_retention_sec`은 별도(`MemoryBuffer` 생성자 인자)로 이미 배선되어 있었다.
 
 ## 결과/영향
 
@@ -67,6 +67,6 @@ coverage 비면 빈 dict.
 
 - **러너 통합** — 매 틱 `evaluate → register_triggers`, `finalize_ready(observed_until)` 호출. observed_until = 러너 루프 watermark.
 - **Transport 연동** — finalize가 낸 번들을 `Transport.send`로.
-- **window 설정화** — `PRE_SEC`/`POST_SEC` 상수 → config 주입(§7).
+- **window 설정화(부분 완료)** — `POST_SEC`은 §7에서 config 주입 완료. `PRE_SEC`은 대칭 180 확정([ADR-001](ADR-001-snapshot-window.md))이라 상수로 남음.
 - **재트리거 다중 세션** — 현재 단일 세션. 인시던트가 짧게 반복되면 재검토(MVP 밖).
 - **지속형 이상의 세션 재개 — §2 "한 인시던트 = 번들 1개"가 깨진다.** detector가 무상태라 이상이 지속되는 동안 매 틱 발화하는데, finalize로 세션이 닫히면 다음 틱 발화가 **새 세션을 연다**. 재현: CPU plateau 345초([ADR-006](ADR-006-trigger-detectors.md) 실측 23샘플×15초) → anchor만 60초씩 밀린 **번들 5개**가 거의 같은 구간을 중복 전송. MVP 3종 중 `Perf_CPU_Contention`이 이 케이스다. 선택지 — ⓐ finalize 후 쿨다운 동안 같은 `detector_type` 무시, ⓑ detector에 발화 억제 상태 부여(무상태 원칙 깨짐), ⓒ 현 동작을 인정하고 중앙에서 dedup.

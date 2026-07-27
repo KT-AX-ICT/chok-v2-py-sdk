@@ -31,12 +31,9 @@ from rca_sdk.schemas.snapshot import (
 )
 from rca_sdk.trigger.models import TriggerEvidence
 
-# anchor 앞뒤 대칭 3분 (ADR-001). POST_SEC 은 config 의 post_trigger_wait_sec 와 같다 —
-# 주입은 러너 소관. buffer_retention_sec(210) 은 버퍼 보존이라 이 값들과 별개다.
-#
-# Pre 를 210 으로 두는 안이 검토 중이다(ADR-001 §비대칭 검토). anchor 는 발단보다 항상 늦게
-# 잡히고(anchor = 발단 + 탐지 지연), 그 지연이 Pre 만 갉아먹기 때문. 다만 실측 검증 전이라
-# 대칭 180 을 유지한다.
+# anchor 앞뒤 대칭 3분 (ADR-001, 확정). POST_SEC 은 SnapshotManager 기본값이자 config 의
+# post_trigger_wait_sec 기본값이다 — 실제 주입은 build_runner() 가 한다(runner.py).
+# buffer_retention_sec(210) 은 버퍼 보존이라 이 값들과 별개다.
 PRE_SEC = 180   # anchor 앞 3분 (Pre)
 POST_SEC = 180  # anchor 뒤 3분 (Post)
 
@@ -61,12 +58,14 @@ class SnapshotManager:
         log_truncation_enabled: bool = True,
         log_truncation_cap: int = 5000,
         log_truncation_backstop_cap: int = 50000,
+        post_trigger_wait_sec: int = POST_SEC,
     ) -> None:
         self._session: _CaptureSession | None = None  # None = 진행 중 캡처 없음
         self._company_code = company_code
         self._log_truncation_enabled = log_truncation_enabled
         self._log_cap = log_truncation_cap
         self._log_backstop_cap = log_truncation_backstop_cap
+        self._post_trigger_wait_sec = post_trigger_wait_sec
 
     def register_triggers(self, evidences: list[TriggerEvidence], buffer: MemoryBuffer) -> None:
         if not evidences:
@@ -76,7 +75,7 @@ class SnapshotManager:
             # 최초 트리거 → 새 세션. 가장 이른 발화가 anchor.
             anchor = min(e.trigger_time for e in evidences)
             window_start = anchor - timedelta(seconds=PRE_SEC)
-            window_end = anchor + timedelta(seconds=POST_SEC)
+            window_end = anchor + timedelta(seconds=self._post_trigger_wait_sec)
             # Pre 를 지금 캡처한다 — 버퍼는 롤링이라 나중엔 앞 3분이 사라진다.
             pre = buffer.get_snapshot(window_start, anchor)
             self._session = _CaptureSession(
