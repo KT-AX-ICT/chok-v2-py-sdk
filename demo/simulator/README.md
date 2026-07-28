@@ -40,3 +40,20 @@ scripts/run_demo_server.sh --baseline-sec 300
 스크립트는 `RCA_SOURCE_ROOT`가 없으면 `var/demo-runs/<실행ID>`를 새로 만들고 두 프로세스에
 공유한다. 사용자가 직접 지정한 경로는 비어 있어야 한다. 이는 collector의 tail offset이
 프로세스 메모리에만 있어 기존 파일을 재실행 때 처음부터 읽는 문제를 막기 위한 정책이다.
+
+## 실행 로그와 정답 타임라인
+
+콘솔에는 simulator 시작·종료와 각 baseline·장애 시나리오의 시작·종료를 cycle, 순번,
+KST 시각과 함께 출력한다. 채점용 정답은 관측 데이터와 분리해 다음 JSONL에 기록한다.
+
+```text
+<RCA_SOURCE_ROOT>/.simulator/ground-truth.jsonl
+```
+
+각 phase는 `phase_started`와 `phase_completed` 두 이벤트로 남고, 시각은 자동 채점용
+`*Utc`와 프론트 화면 대조용 `*Kst`를 함께 제공한다. Spring report의
+`detectedAt`(SDK bundle의 `triggerInfo.triggerTime`)이 incident의
+`[startUtc, plannedEndUtc)` 구간에 들어가는지 확인하면 시나리오를 매칭할 수 있다.
+`createdAt`은 분석 지연이 포함되므로 매칭 기준으로 사용하지 않는다. normal 구간의 report는
+오탐, 완료된 incident 구간에 report가 없으면 미탐으로 판정할 수 있다. 시나리오명은 bundle이나
+`log/metric/trace`에 넣지 않아 RCA 분석 과정에 정답이 노출되지 않는다.

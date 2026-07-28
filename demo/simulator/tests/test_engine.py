@@ -1,6 +1,7 @@
 from __future__ import annotations
 
-from datetime import UTC, datetime, timedelta
+import json
+from datetime import UTC, datetime, timedelta, timezone
 from pathlib import Path
 
 from demo.replayer.scenarios import Source
@@ -55,14 +56,56 @@ def test_one_cycle_runs_normal_before_each_incident_in_fixed_order(tmp_path: Pat
 
     simulator.run()
 
-    assert messages == [
-        message
-        for name in INCIDENT_ORDER
-        for message in (
-            f"[simulator] baseline 2초 (다음 장애: {name})",
-            f"[simulator] incident {name} {INCIDENT_DURATION_SEC:g}초",
+    assert messages[0].startswith(
+        f"[simulator] 시작 at_kst=2026-07-24T21:00:00+09:00 "
+        f"scenarios={','.join(INCIDENT_ORDER)} ground_truth="
+    )
+    assert messages[-1].startswith("[simulator] 종료 status=completed completed_cycles=1")
+    for index, name in enumerate(INCIDENT_ORDER, start=1):
+        assert any(
+            f"[simulator] baseline 시작 cycle=1 next={name}" in message
+            for message in messages
         )
-    ]
+        assert any(
+            f"[simulator] baseline 종료 cycle=1 next={name}" in message
+            for message in messages
+        )
+        assert any(
+            f"[simulator] scenario 시작 cycle=1 index={index} name={name}" in message
+            for message in messages
+        )
+        assert any(
+            f"[simulator] scenario 종료 cycle=1 index={index} name={name}" in message
+            for message in messages
+        )
     assert clock.now == NOW + timedelta(
         seconds=len(INCIDENT_ORDER) * (2 + INCIDENT_DURATION_SEC)
+    )
+
+    truth_path = tmp_path / "out" / ".simulator" / "ground-truth.jsonl"
+    events = [
+        json.loads(line)
+        for line in truth_path.read_text(encoding="utf-8").splitlines()
+    ]
+    assert events[0]["event"] == "simulator_started"
+    assert events[0]["scenarios"] == list(INCIDENT_ORDER)
+    assert events[-1] == {
+        "event": "simulator_stopped",
+        "runId": events[0]["runId"],
+        "atUtc": clock.now.isoformat().replace("+00:00", "Z"),
+        "atKst": clock.now.astimezone(
+            timezone(timedelta(hours=9))
+        ).isoformat(),
+        "status": "completed",
+        "completedCycles": 1,
+    }
+    incident_starts = [
+        event
+        for event in events
+        if event["event"] == "phase_started" and event["phase"] == "incident"
+    ]
+    assert [event["scenario"] for event in incident_starts] == list(INCIDENT_ORDER)
+    assert all(
+        event["plannedEndUtc"] > event["startUtc"]
+        for event in incident_starts
     )
