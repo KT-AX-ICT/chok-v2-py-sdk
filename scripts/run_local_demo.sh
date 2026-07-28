@@ -3,6 +3,15 @@ set -uo pipefail
 cd "$(dirname "$0")/.."
 mkdir -p /tmp/rca_scenario_logs
 
+if [[ -z "${VIRTUAL_ENV:-}" ]]; then
+  if [[ -f ".venv/bin/activate" ]]; then
+    source .venv/bin/activate
+  else
+    echo "[run_local_demo] .venv가 없습니다 — 먼저 'uv sync' 를 실행하세요" >&2
+    exit 1
+  fi
+fi
+
 GRACE_AFTER_BUNDLE_SEC=60
 POST_WAIT_BUFFER_SEC=240
 
@@ -14,6 +23,11 @@ run_one_scenario() {
   local replay_pid="" collect_pid=""
 
   cleanup() {
+    # 이 트랩이 한 번이라도 돌면 즉시 해제한다 — 안 그러면 함수가 정상 반환된 뒤
+    # (local 스코프가 사라진 뒤) EXIT 트랩이 한 번 더 발동해 collect_pid/replay_pid
+    # 참조에서 set -u 로 인해 "unbound variable" 로 죽으면서 아래 kill 이 실행되지
+    # 않고 rca-collect 가 안 죽은 채 다음 시나리오로 넘어갈 수 있다.
+    trap - EXIT INT TERM
     [[ -n "$collect_pid" ]] && kill -TERM "$collect_pid" 2>/dev/null || true
     [[ -n "$replay_pid" ]] && kill -TERM "$replay_pid" 2>/dev/null || true
     wait 2>/dev/null || true
@@ -38,13 +52,22 @@ run_one_scenario() {
   wait "$replay_pid"
   echo "[run_local_demo] 리플레이어 종료됨 — rca-collect 는 계속 돕니다."
   wait "$collect_pid"
+
+  # 정상 종료 경로 — 트랩이 local 스코프 밖에서 재발동하지 않도록 여기서도 해제.
+  trap - EXIT INT TERM
 }
 
 for s in code_media code_text code_user; do
   LOG="/tmp/rca_scenario_logs/${s}.log"
+  : > "$LOG"
   echo "===== [$s] 시작 $(date '+%H:%M:%S') ====="
   ( run_one_scenario "$s" ) > "$LOG" 2>&1 &
   pid=$!
+
+  # 감지/제어 로직은 그대로 $LOG 를 grep 하고, 터미널에는 tail -f 로 같은 내용을
+  # 실시간으로 같이 흘려준다 — 미리 touch(: >)해둬야 BSD tail -f 가 바로 붙는다.
+  tail -f -n +1 "$LOG" &
+  tail_pid=$!
 
   bundle_seen=0
   grace_deadline=0
@@ -77,6 +100,8 @@ for s in code_media code_text code_user; do
     kill -TERM "$pid" 2>/dev/null || true
   fi
   wait "$pid" 2>/dev/null || true
+  kill "$tail_pid" 2>/dev/null || true
+  wait "$tail_pid" 2>/dev/null || true
 
   echo "===== [$s] 종료 $(date '+%H:%M:%S') ====="
   echo "--- [$s] 트리거/전송 요약 ---"
