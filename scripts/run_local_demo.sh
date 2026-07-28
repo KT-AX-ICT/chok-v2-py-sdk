@@ -79,9 +79,10 @@ for s in code_media code_text code_user; do
   ( run_one_scenario "$s" ) > "$LOG" 2>&1 &
   pid=$!
 
-  # 감지/제어 로직은 그대로 $LOG 를 grep 하고, 터미널에는 tail -f 로 같은 내용을
-  # 실시간으로 같이 흘려준다 — 미리 touch(: >)해둬야 BSD tail -f 가 바로 붙는다.
-  tail -f -n +1 "$LOG" &
+  # 감지/제어 로직은 그대로 전체 $LOG 를 grep 하고, 터미널에는 트리거/번들 줄만
+  # 실시간으로 흘려준다 (파싱 실패 warning 등 잡음 제외). --line-buffered 없으면
+  # grep 이 출력을 버퍼링해서 끝에 한번에 몰아서 찍는다.
+  tail -f -n +1 "$LOG" | grep --line-buffered -E "트리거 발화|번들 전송" &
   tail_pid=$!
 
   bundle_seen=0
