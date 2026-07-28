@@ -55,7 +55,7 @@ python scripts/mock_ingest_server.py
 
 # 터미널 2: 리플레이어 + rca-collect 동시 실행
 source .venv/bin/activate
-scripts/run_local_demo.sh cpu   # <scenario: cpu|kill_media|code_media> [duration_sec]
+scripts/run_local_demo.sh cpu   # <scenario> [duration_sec]
 ```
 
 터미널 2에 `트리거 발화: ...` → `번들 전송 완료: ...`가 뜨면, 터미널 1에도 같은 순간
@@ -78,6 +78,19 @@ RCA_COLLECT_ENDPOINT=http://<서버 주소>:8000/ingest scripts/run_local_demo.s
 
 `run_local_demo.sh`는 리플레이어로 `var/`를 채우면서 동시에 `rca-collect`를 띄우고,
 `Ctrl+C` 한 번으로 둘 다 종료한다. `duration_sec`을 생략하면 데이터셋 끝까지 재생한다.
+
+### 시나리오 선택 없는 연속 데모
+
+SDK 저장소에 포함된 AnoMod 정상 baseline과 등록된 장애 시나리오를
+`normal → 장애 → normal → 다음 장애` 순서로 계속 재생하려면:
+
+```bash
+scripts/run_demo_server.sh
+```
+
+별도 설정이 없으면 실행마다 `var/demo-runs/<실행ID>`를 만들고 기존 `rca-collect`와 새
+simulator가 같은 경로를 사용한다. 자세한 순환 시간과 옵션은
+[demo/simulator/README.md](demo/simulator/README.md)를 참고한다.
 
 ## MVP 범위
 
