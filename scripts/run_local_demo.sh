@@ -15,6 +15,21 @@ fi
 GRACE_AFTER_BUNDLE_SEC=60
 POST_WAIT_BUFFER_SEC=240
 
+# 이전 실행을 Ctrl+C 등으로 중간에 멈췄을 때 안 죽고 남은 tail -f 뷰어가 있으면
+# 정리한다 — 안 그러면 재실행할 때마다 뷰어가 하나씩 쌓여서 같은 로그 줄이
+# 여러 번 찍히는 것처럼 보인다 (실제로 이벤트가 중복 발생하는 게 아님).
+pkill -f "tail -f -n \+1 /tmp/rca_scenario_logs/" 2>/dev/null || true
+
+pid=""
+tail_pid=""
+cleanup_all() {
+  trap - EXIT INT TERM
+  [[ -n "$tail_pid" ]] && kill "$tail_pid" 2>/dev/null || true
+  [[ -n "$pid" ]] && kill -TERM "$pid" 2>/dev/null || true
+  wait 2>/dev/null || true
+}
+trap cleanup_all EXIT INT TERM
+
 # 시나리오 1개를 재생 + 수집. 재귀 호출 대신 함수로 둬서, 바깥 루프가 이 함수를
 # 백그라운드 서브셸로 띄우고 PID 로 직접 감시·종료할 수 있게 한다.
 run_one_scenario() {
@@ -104,7 +119,5 @@ for s in code_media code_text code_user; do
   wait "$tail_pid" 2>/dev/null || true
 
   echo "===== [$s] 종료 $(date '+%H:%M:%S') ====="
-  echo "--- [$s] 트리거/전송 요약 ---"
-  grep -E "트리거 발화|번들 전송" "$LOG" || echo "(트리거/전송 로그 없음)"
 done
 echo "ALL_DONE"
